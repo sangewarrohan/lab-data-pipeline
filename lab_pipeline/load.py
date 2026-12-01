@@ -39,6 +39,13 @@ def ensure_schema(engine: Engine) -> None:
         run_migration(engine, migration_file)
 
 
+def run_migrations(engine: Engine | None = None) -> None:
+    """Convenience helper to run migrations."""
+    if engine is None:
+        engine = get_engine()
+    ensure_schema(engine)
+
+
 def load_clean_data(engine: Engine, clean_df: pd.DataFrame) -> int:
     """Load clean DataFrame into lab_results table idempotently.
 
@@ -79,20 +86,19 @@ def load_clean_data(engine: Engine, clean_df: pd.DataFrame) -> int:
             ) ON COMMIT DROP
         """))
 
-        # Use psycopg's copy_expert for fast bulk insert
+        # Use psycopg 3's copy for fast bulk insert
         raw_conn = conn.connection.driver_connection
         with raw_conn.cursor() as cur:
             # Write DataFrame to CSV in memory
             import io
             buffer = io.StringIO()
-            df.to_csv(buffer, index=False, header=False, na_rep="NULL")
+            # Replace NaNs with empty string or specific value handled by SQL
+            df.to_csv(buffer, index=False, header=False, na_rep="")
             buffer.seek(0)
 
             # COPY into temp table
-            cur.copy_expert(
-                "COPY temp_lab_results FROM STDIN WITH (FORMAT CSV, NULL 'NULL')",
-                buffer
-            )
+            with cur.copy("COPY temp_lab_results FROM STDIN WITH (FORMAT CSV)") as copy:
+                copy.write(buffer.read())
 
         # Insert from temp to main table with ON CONFLICT DO NOTHING
         result = conn.execute(text("""
@@ -152,13 +158,11 @@ def load_validation_report(engine: Engine, bad_df: pd.DataFrame) -> int:
         with raw_conn.cursor() as cur:
             import io
             buffer = io.StringIO()
-            df.to_csv(buffer, index=False, header=False, na_rep="NULL")
+            df.to_csv(buffer, index=False, header=False, na_rep="")
             buffer.seek(0)
 
-            cur.copy_expert(
-                "COPY temp_validation_reports FROM STDIN WITH (FORMAT CSV, NULL 'NULL')",
-                buffer
-            )
+            with cur.copy("COPY temp_validation_reports FROM STDIN WITH (FORMAT CSV)") as copy:
+                copy.write(buffer.read())
 
         result = conn.execute(text("""
             INSERT INTO validation_reports (sample_id, animal_id, animal_type, breed, test_type, result_value, unit, collected_date, clinic, errors, row_index)
@@ -171,7 +175,7 @@ def load_validation_report(engine: Engine, bad_df: pd.DataFrame) -> int:
         return inserted
 
 
-def load_data(csv_path: Path | str) -> dict[str, Any]:
+def load_data(csv_path: Path | str, validate: bool = True) -> dict[str, Any]:
     """Main load function: validate CSV, run migrations, load clean and bad data.
 
     Args:
@@ -206,6 +210,8 @@ def load_data(csv_path: Path | str) -> dict[str, Any]:
         "clean": len(clean_df),
         "bad": len(bad_df),
         "inserted": inserted,
+        "skipped": len(clean_df) - inserted,
+        "validation_errors": len(bad_df),
     }
 
 

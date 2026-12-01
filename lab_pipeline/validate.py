@@ -132,7 +132,7 @@ def validate_result_value_range(row: dict[str, Any]) -> tuple[bool, str | None]:
     if test_type not in VALID_TEST_TYPES:
         return True, None  # Let validate_test_type catch this
 
-    if result_value is None:
+    if result_value is None or (isinstance(result_value, float) and result_value != result_value):  # NaN check
         return False, "result_value is missing"
 
     try:

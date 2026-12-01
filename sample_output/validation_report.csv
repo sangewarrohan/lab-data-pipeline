@@ -1,0 +1,21 @@
+errors,count
+Invalid sample_id format: SMP-DUPLICATE-0001,15
+Invalid date format (expected YYYY-MM-DD): not-a-date,15
+"Unknown test_type: UNKNOWN_TEST_XYZ. Valid: ALP, ALT, AST, BUN, CBC, CHOL, CREA, FT4, GLU, HCT, HDL, HGB, LDL, PLT, RBC, TBIL, TRIG, TSH, VITD, WBC",15
+result_value cannot be negative: -999.0,13
+"Unit mismatch for TBIL: expected 'mg/dL', got 'invalid_unit_xyz'",3
+Invalid sample_id format: ,3
+"Unit mismatch for HCT: expected '%', got 'invalid_unit_xyz'",3
+Unknown clinic: nan,3
+"Unit mismatch for ALP: expected 'U/L', got 'invalid_unit_xyz'",2
+"Unit mismatch for VITD: expected 'ng/mL', got 'invalid_unit_xyz'",2
+Invalid date format (expected YYYY-MM-DD): nan,2
+"Unit mismatch for BUN: expected 'mg/dL', got 'invalid_unit_xyz'",1
+"Unit mismatch for HDL: expected 'mg/dL', got 'nan'",1
+"Unit mismatch for ALT: expected 'U/L', got 'invalid_unit_xyz'",1
+"result_value 608.0 out of range for AST [10, 60]",1
+"result_value 882.2 out of range for VITD [5, 80]",1
+"result_value 112.6 out of range for FT4 [0.7, 2.0]",1
+"result_value 1507.9 out of range for ALP [30, 150]",1
+"result_value 150083.5 out of range for WBC [3000, 15000]",1
+"result_value 1519.0 out of range for ALP [30, 150]",1

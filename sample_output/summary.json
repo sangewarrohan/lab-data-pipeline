@@ -1,0 +1,14 @@
+{
+  "total_samples": 900,
+  "unique_animals": 900,
+  "unique_test_types": 20,
+  "unique_clinics": 10,
+  "validation_errors": 100,
+  "date_range": "2024-12-01 to 2026-12-01",
+  "report_row_counts": {
+    "animal_type_summary": 60,
+    "data_quality_report": 20,
+    "test_type_summary": 20,
+    "window_function_report": 900
+  }
+}

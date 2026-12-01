@@ -1,0 +1,1001 @@
+sample_id,animal_id,animal_type,breed,test_type,result_value,unit,collected_date,clinic
+SMP-449499-0566,ANM-52081-566,ferret,Standard,FT4,1.3,ng/dL,2025-06-26,Metro Pet Hospital
+SMP-751194-0515,ANM-17894-515,rabbit,Mini Rex,WBC,9451.3,cells/µL,2026-06-12,Hilltop Animal Clinic
+SMP-346205-0745,ANM-80457-745,dog,Mixed,FT4,1.9,ng/dL,2025-08-20,Downtown Vet Clinic
+SMP-401601-0842,ANM-88696-842,hamster,Syrian,FT4,1.4,ng/dL,2025-11-12,Eastside Veterinary Group
+SMP-557007-0370,ANM-73654-370,guinea_pig,Peruvian,LDL,192.6,mg/dL,2025-08-18,Lakeside Pet Hospital
+SMP-148458-0314,ANM-42092-314,dog,Poodle,TRIG,438.9,mg/dL,2025-12-05,Downtown Vet Clinic
+SMP-733039-0550,ANM-42816-550,cat,Ragdoll,ALT,52.5,U/L,2026-05-22,Riverside Veterinary Center
+SMP-233827-0376,ANM-91560-376,rabbit,Holland Lop,HCT,37.2,%,2026-09-12,Metro Pet Hospital
+SMP-340174-0053,ANM-14207-053,rabbit,Mixed,CREA,0.7,mg/dL,2025-02-09,South County Animal Clinic
+SMP-201255-0833,ANM-58843-833,dog,German Shepherd,HGB,14.2,g/dL,2025-07-03,Riverside Veterinary Center
+SMP-396578-0611,ANM-49132-611,cat,Ragdoll,FT4,1.9,ng/dL,2025-07-15,Lakeside Pet Hospital
+SMP-414569-0193,ANM-69929-193,rabbit,Mini Rex,VITD,52.7,ng/mL,2025-03-06,South County Animal Clinic
+SMP-796101-0308,ANM-92960-308,ferret,Angora,WBC,6278.6,cells/µL,2025-11-20,Riverside Veterinary Center
+SMP-423232-0235,ANM-57795-235,hamster,Syrian,CHOL,221.8,mg/dL,2025-01-27,South County Animal Clinic
+SMP-639131-0128,ANM-41195-128,cat,Maine Coon,ALT,58.4,U/L,2026-01-22,Downtown Vet Clinic
+SMP-515922-0412,ANM-35995-412,cat,Ragdoll,HGB,13.1,g/dL,2026-07-24,Eastside Veterinary Group
+SMP-982554-0091,ANM-93748-091,cat,Mixed,CREA,1.3,mg/dL,2026-10-11,Lakeside Pet Hospital
+SMP-182582-0102,ANM-21226-102,guinea_pig,Abyssinian,TBIL,0.8,mg/dL,2026-02-25,Riverside Veterinary Center
+SMP-355836-0321,ANM-29342-321,dog,Poodle,HGB,11.5,g/dL,2025-06-19,Riverside Veterinary Center
+SMP-499407-0813,ANM-88301-813,cat,Ragdoll,PLT,432049.14,cells/µL,2025-01-25,West Valley Pet Care
+SMP-649414-0923,ANM-20308-923,hamster,Dwarf,HGB,13.8,g/dL,not-a-date,South County Animal Clinic
+SMP-717024-0122,ANM-38864-122,cat,Domestic Shorthair,AST,23.9,U/L,2025-08-27,Eastside Veterinary Group
+SMP-171849-0178,ANM-87992-178,rabbit,Mixed,RBC,6.36,million/µL,2025-02-28,Hilltop Animal Clinic
+SMP-859359-0374,ANM-31632-374,rabbit,Mixed,HDL,47.9,mg/dL,2026-02-24,South County Animal Clinic
+SMP-806073-0141,ANM-95649-141,hamster,Dwarf,VITD,63.2,ng/mL,2025-11-07,Hilltop Animal Clinic
+SMP-514463-0893,ANM-88554-893,rabbit,Netherland Dwarf,PLT,213781.6,cells/µL,2025-06-27,Hilltop Animal Clinic
+SMP-931016-0665,ANM-33600-665,ferret,Standard,TBIL,1.1,mg/dL,2026-03-29,Metro Pet Hospital
+SMP-380150-0610,ANM-10336-610,hamster,Syrian,ALP,114.4,U/L,2025-12-06,Downtown Vet Clinic
+SMP-760021-0502,ANM-99974-502,rabbit,Mini Rex,ALP,84.9,U/L,2026-03-08,Hilltop Animal Clinic
+SMP-900581-0020,ANM-54118-020,cat,Mixed,HGB,11.3,g/dL,2025-01-04,Riverside Veterinary Center
+SMP-807617-0732,ANM-40647-732,rabbit,Netherland Dwarf,CREA,0.6,mg/dL,2026-04-17,Lakeside Pet Hospital
+SMP-457806-0425,ANM-11658-425,cat,Siamese,HDL,44.1,mg/dL,2024-12-07,West Valley Pet Care
+SMP-519904-0572,ANM-82102-572,hamster,Roborovski,RBC,3.86,million/µL,2025-01-11,Central Veterinary Clinic
+SMP-290672-0448,ANM-73904-448,hamster,Dwarf,HGB,11.9,g/dL,2025-03-07,Lakeside Pet Hospital
+SMP-527398-0355,ANM-53369-355,dog,Bulldog,ALT,45.3,U/L,2025-05-17,South County Animal Clinic
+SMP-464069-0421,ANM-79827-421,guinea_pig,Peruvian,CREA,0.9,mg/dL,2025-05-10,Downtown Vet Clinic
+SMP-831295-0491,ANM-26551-491,cat,Persian,LDL,199.6,mg/dL,2025-07-25,Northside Animal Hospital
+SMP-207175-0021,ANM-22156-021,dog,Bulldog,VITD,33.6,ng/mL,2025-08-09,Lakeside Pet Hospital
+SMP-944151-0054,ANM-51347-054,rabbit,Holland Lop,TRIG,34.4,mg/dL,2025-03-05,Downtown Vet Clinic
+SMP-DUPLICATE-0001,ANM-15544-908,guinea_pig,Peruvian,RBC,4.6,million/µL,2026-03-10,West Valley Pet Care
+SMP-629057-0973,ANM-94689-973,hamster,Mixed,BUN,-999.0,mg/dL,2026-07-10,Central Veterinary Clinic
+SMP-717113-0513,ANM-66207-513,ferret,Angora,CHOL,183.1,mg/dL,2025-09-03,Hilltop Animal Clinic
+SMP-271339-0048,ANM-70589-048,dog,Poodle,TSH,1.8,mIU/L,2026-10-11,Downtown Vet Clinic
+SMP-476395-0687,ANM-85341-687,ferret,Mixed,WBC,9963.76,cells/µL,2025-03-06,Northside Animal Hospital
+SMP-928358-0785,ANM-41186-785,ferret,Angora,TRIG,233.5,mg/dL,2026-11-14,Riverside Veterinary Center
+SMP-691807-0379,ANM-96900-379,cat,Domestic Shorthair,CREA,1.5,mg/dL,2025-06-06,Eastside Veterinary Group
+SMP-856648-0874,ANM-52517-874,hamster,Roborovski,ALP,89.1,U/L,2025-04-22,South County Animal Clinic
+SMP-258189-0969,ANM-18109-969,hamster,Dwarf,TRIG,-999.0,mg/dL,2026-04-06,Eastside Veterinary Group
+SMP-309267-0254,ANM-70332-254,dog,Bulldog,LDL,178.0,mg/dL,2025-12-19,Eastside Veterinary Group
+SMP-253557-0935,ANM-43550-935,hamster,Roborovski,TBIL,88.4,mg/dL,2025-02-16,Lakeside Pet Hospital
+SMP-299869-0605,ANM-88561-605,guinea_pig,Peruvian,AST,19.0,U/L,2026-01-09,Downtown Vet Clinic
+SMP-204180-0759,ANM-99873-759,dog,Golden Retriever,TSH,4.1,mIU/L,2026-08-19,Downtown Vet Clinic
+SMP-389282-0763,ANM-34878-763,cat,Ragdoll,BUN,44.1,mg/dL,2025-09-04,Eastside Veterinary Group
+SMP-774079-0060,ANM-70142-060,rabbit,Mini Rex,BUN,37.3,mg/dL,2026-05-07,South County Animal Clinic
+SMP-161483-0160,ANM-31579-160,dog,German Shepherd,CHOL,203.7,mg/dL,2025-03-04,Hilltop Animal Clinic
+SMP-407618-0660,ANM-56984-660,cat,Maine Coon,TRIG,378.2,mg/dL,2025-06-21,Metro Pet Hospital
+SMP-799539-0891,ANM-50425-891,rabbit,Netherland Dwarf,TSH,0.4,mIU/L,2026-07-30,Metro Pet Hospital
+SMP-799330-0239,ANM-23473-239,cat,Maine Coon,LDL,101.4,mg/dL,2025-12-17,West Valley Pet Care
+SMP-250069-0671,ANM-40433-671,cat,Mixed,HDL,33.9,mg/dL,2026-11-23,Eastside Veterinary Group
+SMP-802559-0838,ANM-26021-838,cat,Maine Coon,CHOL,257.9,mg/dL,2025-11-06,Metro Pet Hospital
+SMP-904711-0855,ANM-91490-855,hamster,Dwarf,CREA,1.5,mg/dL,2025-11-28,Eastside Veterinary Group
+SMP-981334-0375,ANM-71261-375,hamster,Mixed,HGB,17.2,g/dL,2025-10-23,Metro Pet Hospital
+SMP-142213-0395,ANM-14067-395,ferret,Angora,BUN,36.2,mg/dL,2026-09-29,Northside Animal Hospital
+SMP-456699-0084,ANM-24621-084,guinea_pig,Mixed,TRIG,347.5,mg/dL,2025-06-26,Hilltop Animal Clinic
+SMP-494976-0999,ANM-94343-999,hamster,Syrian,UNKNOWN_TEST_XYZ,0.4,units,2025-09-07,Riverside Veterinary Center
+SMP-638169-0794,ANM-87812-794,ferret,Mixed,CHOL,128.5,mg/dL,2026-05-27,Eastside Veterinary Group
+SMP-610271-0890,ANM-79066-890,ferret,Angora,TRIG,152.1,mg/dL,2025-11-28,Lakeside Pet Hospital
+SMP-167348-0354,ANM-64377-354,dog,Beagle,TBIL,0.9,mg/dL,2025-11-25,Lakeside Pet Hospital
+SMP-352572-0101,ANM-84364-101,guinea_pig,Mixed,FT4,0.7,ng/dL,2025-12-06,South County Animal Clinic
+SMP-989545-0329,ANM-25906-329,hamster,Dwarf,TRIG,317.6,mg/dL,2026-09-04,Northside Animal Hospital
+SMP-127529-0858,ANM-89822-858,hamster,Roborovski,RBC,5.68,million/µL,2025-05-08,Downtown Vet Clinic
+SMP-163918-0171,ANM-51104-171,rabbit,Netherland Dwarf,HDL,64.2,mg/dL,2025-05-24,Riverside Veterinary Center
+SMP-189771-0455,ANM-41635-455,rabbit,Holland Lop,HDL,93.9,mg/dL,2024-12-31,South County Animal Clinic
+SMP-501124-0252,ANM-15075-252,cat,Ragdoll,AST,33.0,U/L,2024-12-25,Metro Pet Hospital
+SMP-322955-0058,ANM-95909-058,ferret,Mixed,CBC,8089.44,cells/µL,2025-01-21,Northside Animal Hospital
+SMP-127121-0551,ANM-21970-551,ferret,Standard,ALT,64.9,U/L,2026-03-31,Hilltop Animal Clinic
+SMP-688967-0837,ANM-53207-837,guinea_pig,Peruvian,LDL,178.7,mg/dL,2024-12-17,Lakeside Pet Hospital
+SMP-979995-0397,ANM-12671-397,ferret,Angora,HGB,12.9,g/dL,2026-04-19,Eastside Veterinary Group
+SMP-265409-0203,ANM-67433-203,hamster,Roborovski,CBC,18559.35,cells/µL,2026-04-19,Northside Animal Hospital
+SMP-970127-0773,ANM-82641-773,rabbit,Netherland Dwarf,AST,24.7,U/L,2025-03-08,Lakeside Pet Hospital
+SMP-832409-0995,ANM-96787-995,cat,Maine Coon,TRIG,-999.0,mg/dL,2026-10-20,Downtown Vet Clinic
+SMP-739244-0516,ANM-23006-516,ferret,Angora,FT4,1.4,ng/dL,2026-08-08,Downtown Vet Clinic
+SMP-252640-0662,ANM-42007-662,cat,Ragdoll,TBIL,1.3,mg/dL,2026-11-02,West Valley Pet Care
+SMP-903035-0106,ANM-26483-106,cat,Domestic Shorthair,TRIG,152.3,mg/dL,2025-12-31,Eastside Veterinary Group
+SMP-664365-0366,ANM-81582-366,ferret,Standard,HCT,30.8,%,2024-12-14,Northside Animal Hospital
+SMP-768061-0224,ANM-44335-224,hamster,Roborovski,FT4,1.2,ng/dL,2025-03-30,Lakeside Pet Hospital
+SMP-712024-0186,ANM-84085-186,rabbit,Holland Lop,TRIG,452.5,mg/dL,2025-08-12,South County Animal Clinic
+SMP-636004-0304,ANM-72021-304,ferret,Angora,TRIG,326.9,mg/dL,2026-07-16,Northside Animal Hospital
+SMP-598733-0968,ANM-75715-968,ferret,Standard,VITD,882.2,ng/mL,2026-06-11,Metro Pet Hospital
+SMP-420214-0514,ANM-84531-514,dog,Beagle,PLT,110801.25,cells/µL,2026-04-20,South County Animal Clinic
+SMP-549186-0422,ANM-96706-422,ferret,Mixed,PLT,249520.2,cells/µL,2025-07-12,Central Veterinary Clinic
+SMP-867460-0103,ANM-73699-103,dog,Bulldog,HDL,46.9,mg/dL,2025-01-05,Riverside Veterinary Center
+SMP-399105-0164,ANM-65444-164,dog,German Shepherd,CHOL,298.5,mg/dL,2026-08-07,Hilltop Animal Clinic
+SMP-863934-0271,ANM-51114-271,ferret,Mixed,BUN,48.4,mg/dL,2025-03-24,West Valley Pet Care
+SMP-446479-0127,ANM-19287-127,ferret,Mixed,HDL,59.3,mg/dL,2026-11-14,Northside Animal Hospital
+SMP-107540-0123,ANM-19305-123,hamster,Mixed,TRIG,188.1,mg/dL,2025-07-13,Metro Pet Hospital
+SMP-683397-0835,ANM-17861-835,hamster,Syrian,WBC,4118.28,cells/µL,2025-01-25,West Valley Pet Care
+SMP-102973-0778,ANM-46342-778,dog,Golden Retriever,HDL,91.9,mg/dL,2026-05-18,Metro Pet Hospital
+SMP-706794-0409,ANM-13365-409,dog,Golden Retriever,HDL,52.7,mg/dL,2026-07-16,Riverside Veterinary Center
+SMP-246413-0062,ANM-42325-062,rabbit,Holland Lop,CHOL,100.7,mg/dL,2026-07-21,South County Animal Clinic
+SMP-120422-0098,ANM-24662-098,cat,Maine Coon,HCT,47.3,%,2024-12-08,Eastside Veterinary Group
+SMP-514991-0924,ANM-50668-924,ferret,Mixed,HGB,205.3,g/dL,2025-05-18,Lakeside Pet Hospital
+SMP-248298-0993,ANM-55851-993,dog,Golden Retriever,CHOL,290.0,mg/dL,2026-04-18,
+SMP-197758-0832,ANM-66606-832,hamster,Syrian,TRIG,138.0,mg/dL,2025-11-02,West Valley Pet Care
+SMP-656379-0930,ANM-76840-930,dog,German Shepherd,TSH,2.6,invalid_unit_xyz,2026-01-11,Lakeside Pet Hospital
+SMP-456331-0862,ANM-56009-862,rabbit,Netherland Dwarf,LDL,148.0,mg/dL,2025-11-10,Downtown Vet Clinic
+SMP-210665-0428,ANM-66822-428,guinea_pig,Peruvian,RBC,3.78,million/µL,2026-05-20,Central Veterinary Clinic
+SMP-819112-0692,ANM-16428-692,rabbit,Holland Lop,PLT,101649.73,cells/µL,2026-02-24,Eastside Veterinary Group
+SMP-855855-0820,ANM-38183-820,guinea_pig,Peruvian,LDL,168.9,mg/dL,2025-12-13,Hilltop Animal Clinic
+SMP-148050-0034,ANM-96673-034,cat,Ragdoll,TSH,1.3,mIU/L,2026-09-20,Central Veterinary Clinic
+SMP-174637-0530,ANM-40595-530,rabbit,Holland Lop,HDL,89.5,mg/dL,2026-08-28,Hilltop Animal Clinic
+SMP-915573-0407,ANM-31465-407,ferret,Standard,CBC,12831.29,cells/µL,2026-10-16,Riverside Veterinary Center
+SMP-457455-0872,ANM-30631-872,dog,Labrador,HGB,15.4,g/dL,2025-01-21,Hilltop Animal Clinic
+SMP-381433-0439,ANM-52245-439,guinea_pig,Mixed,BUN,25.7,mg/dL,2025-12-06,West Valley Pet Care
+SMP-488028-0873,ANM-50846-873,dog,Mixed,VITD,69.3,ng/mL,2026-10-19,Hilltop Animal Clinic
+SMP-905934-0083,ANM-94012-083,cat,Maine Coon,ALT,65.0,U/L,2025-03-20,Metro Pet Hospital
+SMP-432711-0334,ANM-68008-334,cat,Persian,LDL,58.0,mg/dL,2026-01-05,Eastside Veterinary Group
+SMP-881177-0063,ANM-83579-063,ferret,Angora,PLT,293088.15,cells/µL,2025-09-20,Lakeside Pet Hospital
+SMP-350280-0190,ANM-44814-190,hamster,Roborovski,ALP,149.1,U/L,2026-02-02,Central Veterinary Clinic
+SMP-954628-0933,ANM-29358-933,ferret,Angora,ALP,1532.4,U/L,2026-05-24,Lakeside Pet Hospital
+SMP-897143-0938,ANM-95918-938,guinea_pig,Peruvian,WBC,150083.5,cells/µL,2025-06-14,Northside Animal Hospital
+SMP-443254-0385,ANM-37742-385,dog,Mixed,PLT,238948.1,cells/µL,2025-07-12,West Valley Pet Care
+SMP-673149-0677,ANM-30706-677,rabbit,Netherland Dwarf,RBC,5.42,million/µL,2026-02-21,South County Animal Clinic
+SMP-DUPLICATE-0001,ANM-96057-989,dog,German Shepherd,GLU,96.2,mg/dL,2025-03-15,Downtown Vet Clinic
+SMP-152179-0879,ANM-98338-879,ferret,Standard,CBC,9450.28,cells/µL,2026-08-20,Metro Pet Hospital
+SMP-DUPLICATE-0001,ANM-83889-942,dog,Bulldog,HDL,84.1,mg/dL,2026-09-30,Metro Pet Hospital
+SMP-629903-0009,ANM-88907-009,cat,Mixed,FT4,0.8,ng/dL,2025-01-23,Eastside Veterinary Group
+SMP-745830-0435,ANM-80539-435,ferret,Angora,HGB,16.1,g/dL,2026-01-08,Eastside Veterinary Group
+SMP-804318-0192,ANM-94607-192,ferret,Angora,VITD,67.5,ng/mL,2026-02-11,Eastside Veterinary Group
+SMP-778748-0984,ANM-53863-984,guinea_pig,Abyssinian,UNKNOWN_TEST_XYZ,20.3,units,2026-07-13,Downtown Vet Clinic
+SMP-847581-0113,ANM-50857-113,ferret,Mixed,VITD,13.6,ng/mL,2026-06-17,South County Animal Clinic
+SMP-389930-0480,ANM-87278-480,dog,Beagle,ALP,54.0,U/L,2025-05-22,West Valley Pet Care
+SMP-532322-0245,ANM-13248-245,hamster,Roborovski,HDL,23.6,mg/dL,2025-10-23,Downtown Vet Clinic
+SMP-442589-0709,ANM-64460-709,dog,Golden Retriever,VITD,13.6,ng/mL,2026-08-15,Hilltop Animal Clinic
+SMP-437145-0967,ANM-89299-967,dog,Labrador,ALP,1519.0,U/L,2025-09-24,Metro Pet Hospital
+SMP-561239-0345,ANM-20155-345,cat,Persian,TBIL,0.8,mg/dL,2026-08-15,Metro Pet Hospital
+SMP-962276-0427,ANM-74251-427,cat,Maine Coon,LDL,71.3,mg/dL,2026-05-07,Metro Pet Hospital
+SMP-106182-0363,ANM-56105-363,ferret,Mixed,ALT,54.0,U/L,2025-03-30,Hilltop Animal Clinic
+SMP-629959-0218,ANM-74032-218,dog,German Shepherd,BUN,38.4,mg/dL,2025-06-11,Northside Animal Hospital
+SMP-211834-0685,ANM-41091-685,ferret,Angora,CREA,1.1,mg/dL,2025-12-27,Metro Pet Hospital
+SMP-390782-0342,ANM-78327-342,ferret,Angora,CREA,0.9,mg/dL,2026-09-18,Central Veterinary Clinic
+SMP-413921-0209,ANM-96951-209,cat,Maine Coon,ALP,83.4,U/L,2026-04-04,Metro Pet Hospital
+SMP-665492-0112,ANM-36365-112,ferret,Angora,TRIG,390.4,mg/dL,2026-06-13,Downtown Vet Clinic
+SMP-824156-0459,ANM-72402-459,rabbit,Mixed,TSH,3.9,mIU/L,2026-07-11,Northside Animal Hospital
+SMP-299312-0275,ANM-43386-275,ferret,Mixed,RBC,4.77,million/µL,2025-11-26,Central Veterinary Clinic
+SMP-892280-0700,ANM-96400-700,guinea_pig,Peruvian,AST,47.5,U/L,2026-06-16,Riverside Veterinary Center
+SMP-994905-0365,ANM-64921-365,cat,Ragdoll,HDL,70.3,mg/dL,2025-03-07,Riverside Veterinary Center
+SMP-678478-0226,ANM-66057-226,ferret,Standard,TSH,2.3,mIU/L,2026-04-12,Riverside Veterinary Center
+SMP-464863-0565,ANM-63523-565,rabbit,Mixed,CBC,7623.67,cells/µL,2026-09-27,South County Animal Clinic
+SMP-736130-0300,ANM-95813-300,hamster,Syrian,LDL,96.4,mg/dL,2025-08-07,Central Veterinary Clinic
+SMP-DUPLICATE-0001,ANM-96980-992,guinea_pig,Mixed,TBIL,0.3,mg/dL,2026-05-18,Eastside Veterinary Group
+SMP-544611-0882,ANM-73656-882,guinea_pig,Peruvian,GLU,141.3,mg/dL,2025-10-17,South County Animal Clinic
+SMP-332120-0736,ANM-94889-736,hamster,Syrian,WBC,12910.91,cells/µL,2025-03-23,Downtown Vet Clinic
+SMP-472528-0041,ANM-37460-041,cat,Ragdoll,GLU,162.2,mg/dL,2025-09-25,West Valley Pet Care
+SMP-968962-0430,ANM-70258-430,cat,Maine Coon,TSH,1.3,mIU/L,2025-12-26,South County Animal Clinic
+SMP-887352-0082,ANM-44973-082,hamster,Roborovski,VITD,35.5,ng/mL,2026-12-01,South County Animal Clinic
+SMP-671015-0535,ANM-39466-535,cat,Maine Coon,HGB,13.7,g/dL,2025-09-19,Eastside Veterinary Group
+SMP-438908-0947,ANM-92210-947,ferret,Mixed,PLT,4500055.0,cells/µL,2026-08-17,West Valley Pet Care
+SMP-594379-0733,ANM-13280-733,guinea_pig,Abyssinian,TBIL,0.2,mg/dL,2025-09-03,Downtown Vet Clinic
+SMP-965845-0438,ANM-87656-438,guinea_pig,Abyssinian,CREA,1.2,mg/dL,2025-01-30,Metro Pet Hospital
+SMP-333752-0257,ANM-13101-257,dog,German Shepherd,CREA,0.9,mg/dL,2026-06-07,Downtown Vet Clinic
+SMP-535673-0601,ANM-73242-601,guinea_pig,Mixed,ALT,71.8,U/L,2025-07-29,Central Veterinary Clinic
+SMP-593152-0390,ANM-12540-390,ferret,Angora,CBC,16443.05,cells/µL,2025-04-29,Eastside Veterinary Group
+SMP-196781-0220,ANM-93136-220,guinea_pig,Abyssinian,HGB,17.6,g/dL,2026-10-18,Lakeside Pet Hospital
+SMP-496922-0028,ANM-20328-028,rabbit,Mini Rex,ALP,37.0,U/L,2025-04-30,Northside Animal Hospital
+SMP-576877-0727,ANM-58311-727,ferret,Mixed,FT4,1.0,ng/dL,2025-01-15,Metro Pet Hospital
+SMP-618317-0447,ANM-52600-447,ferret,Mixed,LDL,103.2,mg/dL,2026-06-01,Northside Animal Hospital
+SMP-856086-0841,ANM-16743-841,hamster,Mixed,VITD,24.3,ng/mL,2026-11-26,Central Veterinary Clinic
+SMP-179688-0413,ANM-87607-413,dog,Golden Retriever,CBC,10871.07,cells/µL,2025-05-23,Riverside Veterinary Center
+SMP-701987-0852,ANM-39643-852,guinea_pig,Peruvian,TBIL,1.1,mg/dL,2025-03-30,Central Veterinary Clinic
+SMP-180458-0959,ANM-94497-959,cat,Mixed,HGB,-999.0,g/dL,2025-03-25,Central Veterinary Clinic
+SMP-498382-0022,ANM-22676-022,hamster,Syrian,BUN,35.6,mg/dL,2026-08-06,Lakeside Pet Hospital
+SMP-232321-0809,ANM-46046-809,hamster,Mixed,TSH,3.4,mIU/L,2026-07-02,Metro Pet Hospital
+SMP-350867-0344,ANM-45992-344,cat,Persian,VITD,69.6,ng/mL,2026-01-09,Metro Pet Hospital
+SMP-934794-0236,ANM-15229-236,cat,Persian,CBC,14945.88,cells/µL,2026-01-19,Metro Pet Hospital
+SMP-681242-0964,ANM-15376-964,dog,Bulldog,BUN,27.6,mg/dL,not-a-date,West Valley Pet Care
+SMP-520172-0500,ANM-74454-500,guinea_pig,Mixed,FT4,0.7,ng/dL,2026-04-26,Eastside Veterinary Group
+SMP-411120-0168,ANM-38534-168,dog,Golden Retriever,HCT,49.3,%,2025-10-03,Metro Pet Hospital
+SMP-978157-0612,ANM-86931-612,cat,Maine Coon,ALT,12.7,U/L,2026-10-05,Eastside Veterinary Group
+SMP-571029-0014,ANM-87236-014,cat,Mixed,TSH,1.8,mIU/L,2026-10-05,Eastside Veterinary Group
+SMP-580292-0800,ANM-94323-800,rabbit,Netherland Dwarf,TRIG,355.9,mg/dL,2026-06-28,Downtown Vet Clinic
+SMP-609231-0158,ANM-73092-158,dog,Bulldog,TSH,0.7,mIU/L,2026-03-18,Metro Pet Hospital
+SMP-749641-0734,ANM-83584-734,dog,Mixed,TRIG,264.3,mg/dL,2026-01-12,Northside Animal Hospital
+SMP-596564-0400,ANM-97747-400,ferret,Mixed,CREA,1.8,mg/dL,2026-09-09,Lakeside Pet Hospital
+SMP-800305-0208,ANM-82692-208,hamster,Mixed,HDL,95.1,mg/dL,2026-02-18,Central Veterinary Clinic
+SMP-449555-0991,ANM-20682-991,cat,Ragdoll,HDL,-999.0,mg/dL,2025-08-08,Metro Pet Hospital
+SMP-342495-0351,ANM-60205-351,rabbit,Holland Lop,FT4,0.8,ng/dL,2025-07-13,Downtown Vet Clinic
+SMP-225812-0899,ANM-11013-899,cat,Siamese,CHOL,270.8,mg/dL,2026-07-26,Eastside Veterinary Group
+SMP-782054-0434,ANM-45400-434,rabbit,Netherland Dwarf,ALT,45.9,U/L,2025-07-10,Hilltop Animal Clinic
+SMP-455395-0823,ANM-69441-823,cat,Siamese,HCT,39.1,%,2026-08-02,Eastside Veterinary Group
+SMP-659543-0645,ANM-59808-645,dog,Bulldog,ALT,73.2,U/L,2026-10-27,Lakeside Pet Hospital
+SMP-326040-0885,ANM-77154-885,cat,Siamese,TBIL,1.2,mg/dL,2026-07-01,Hilltop Animal Clinic
+SMP-894993-0458,ANM-41499-458,rabbit,Mini Rex,RBC,5.19,million/µL,2025-04-30,Riverside Veterinary Center
+SMP-813928-0701,ANM-27927-701,cat,Siamese,CBC,15361.87,cells/µL,2026-07-20,Eastside Veterinary Group
+SMP-527809-0595,ANM-22217-595,hamster,Roborovski,FT4,1.9,ng/dL,2026-09-16,Central Veterinary Clinic
+SMP-DUPLICATE-0001,ANM-76497-954,dog,Bulldog,HGB,12.8,g/dL,2026-07-13,South County Animal Clinic
+SMP-899929-0618,ANM-81228-618,ferret,Angora,CHOL,229.8,mg/dL,2026-06-06,Lakeside Pet Hospital
+SMP-998348-0361,ANM-85456-361,rabbit,Mixed,FT4,1.6,ng/dL,2026-01-29,Hilltop Animal Clinic
+SMP-238890-0200,ANM-55745-200,dog,Mixed,ALP,77.3,U/L,2026-03-06,Lakeside Pet Hospital
+SMP-503906-0274,ANM-85574-274,guinea_pig,Peruvian,TSH,4.1,mIU/L,2025-01-14,Lakeside Pet Hospital
+SMP-356787-0002,ANM-39256-002,dog,Labrador,CHOL,118.7,mg/dL,2026-04-07,Lakeside Pet Hospital
+SMP-177794-0955,ANM-50685-955,cat,Siamese,FT4,60.0,ng/dL,2026-01-28,Northside Animal Hospital
+SMP-448121-0632,ANM-23154-632,hamster,Mixed,AST,45.2,U/L,2025-09-16,West Valley Pet Care
+SMP-232731-0488,ANM-45954-488,guinea_pig,American,AST,10.5,U/L,2026-03-12,Eastside Veterinary Group
+SMP-378361-0268,ANM-15014-268,hamster,Dwarf,TRIG,201.0,mg/dL,2026-02-15,Riverside Veterinary Center
+SMP-424620-0998,ANM-83259-998,dog,German Shepherd,TRIG,273.8,mg/dL,not-a-date,Central Veterinary Clinic
+SMP-812131-0373,ANM-62994-373,cat,Persian,ALT,64.0,U/L,2024-12-10,Eastside Veterinary Group
+SMP-854717-0285,ANM-49363-285,rabbit,Holland Lop,HCT,46.0,%,2025-11-16,Lakeside Pet Hospital
+SMP-925206-0771,ANM-84000-771,cat,Siamese,LDL,118.5,mg/dL,2025-07-02,West Valley Pet Care
+SMP-587115-0327,ANM-16582-327,hamster,Dwarf,ALP,44.6,U/L,2026-05-10,West Valley Pet Care
+SMP-427626-0843,ANM-56090-843,guinea_pig,Peruvian,AST,15.3,U/L,2025-09-21,Downtown Vet Clinic
+SMP-173201-0607,ANM-46208-607,rabbit,Mini Rex,LDL,195.6,mg/dL,2026-08-21,Eastside Veterinary Group
+SMP-913423-0695,ANM-40162-695,dog,Beagle,CBC,6390.04,cells/µL,2025-11-14,Central Veterinary Clinic
+SMP-249811-0061,ANM-44718-061,guinea_pig,Peruvian,LDL,183.9,mg/dL,2026-10-10,Northside Animal Hospital
+SMP-579027-0682,ANM-49599-682,ferret,Angora,HDL,60.6,mg/dL,2026-06-10,Lakeside Pet Hospital
+SMP-159942-0172,ANM-16572-172,rabbit,Mini Rex,TRIG,491.0,mg/dL,2026-04-01,Downtown Vet Clinic
+SMP-994787-0684,ANM-73335-684,ferret,Angora,PLT,329052.13,cells/µL,2026-04-18,Metro Pet Hospital
+SMP-666456-0780,ANM-42853-780,ferret,Standard,CBC,6583.29,cells/µL,2025-02-25,Eastside Veterinary Group
+SMP-195674-0564,ANM-71605-564,cat,Persian,BUN,10.7,mg/dL,2026-03-01,Northside Animal Hospital
+SMP-177680-0501,ANM-85631-501,ferret,Standard,BUN,31.0,mg/dL,2025-05-31,West Valley Pet Care
+SMP-822858-0525,ANM-87832-525,ferret,Standard,BUN,36.6,mg/dL,2026-07-19,Eastside Veterinary Group
+SMP-452737-0446,ANM-13761-446,ferret,Angora,LDL,121.1,mg/dL,2026-02-11,Central Veterinary Clinic
+SMP-827712-0657,ANM-49251-657,rabbit,Netherland Dwarf,AST,24.0,U/L,2025-07-16,Northside Animal Hospital
+SMP-831380-0621,ANM-41300-621,guinea_pig,American,FT4,0.9,ng/dL,2026-01-10,Downtown Vet Clinic
+SMP-904150-0404,ANM-58351-404,dog,Beagle,HDL,55.6,mg/dL,2026-10-06,Hilltop Animal Clinic
+SMP-685181-0507,ANM-64548-507,cat,Persian,HGB,15.5,g/dL,2025-06-26,Riverside Veterinary Center
+SMP-634150-0263,ANM-62386-263,rabbit,Netherland Dwarf,WBC,3920.77,cells/µL,2026-08-31,Downtown Vet Clinic
+SMP-561865-0496,ANM-54657-496,rabbit,Holland Lop,CBC,14511.37,cells/µL,2026-06-16,Eastside Veterinary Group
+SMP-363319-0219,ANM-16658-219,guinea_pig,Mixed,RBC,5.83,million/µL,2025-06-24,Downtown Vet Clinic
+SMP-537983-0914,ANM-47947-914,rabbit,Netherland Dwarf,BUN,-999.0,mg/dL,2026-09-22,West Valley Pet Care
+SMP-197793-0156,ANM-40982-156,guinea_pig,Peruvian,RBC,4.73,million/µL,2026-01-07,Northside Animal Hospital
+SMP-653306-0110,ANM-89507-110,cat,Siamese,CBC,17266.89,cells/µL,2025-03-05,West Valley Pet Care
+SMP-313487-0216,ANM-93130-216,rabbit,Mini Rex,TSH,0.8,mIU/L,2026-11-05,West Valley Pet Care
+SMP-360247-0506,ANM-25525-506,ferret,Standard,RBC,4.44,million/µL,2026-04-01,South County Animal Clinic
+SMP-916964-0927,ANM-32037-927,cat,Domestic Shorthair,TBIL,1.5,mg/dL,,Hilltop Animal Clinic
+SMP-299659-0136,ANM-22363-136,dog,Mixed,HDL,21.0,mg/dL,2026-02-13,Hilltop Animal Clinic
+SMP-233636-0234,ANM-15482-234,rabbit,Holland Lop,TSH,3.9,mIU/L,2025-04-23,Eastside Veterinary Group
+SMP-776149-0761,ANM-57012-761,ferret,Angora,LDL,147.8,mg/dL,2026-10-14,Riverside Veterinary Center
+SMP-127824-0010,ANM-83563-010,dog,Mixed,ALT,26.3,U/L,2026-08-20,Riverside Veterinary Center
+SMP-230394-0542,ANM-71433-542,dog,German Shepherd,HDL,50.6,mg/dL,2026-08-19,Northside Animal Hospital
+SMP-925622-0251,ANM-24168-251,guinea_pig,Mixed,FT4,1.1,ng/dL,2025-10-13,Central Veterinary Clinic
+SMP-250210-0864,ANM-84228-864,dog,Bulldog,FT4,0.9,ng/dL,2026-09-23,Riverside Veterinary Center
+SMP-712554-0173,ANM-72493-173,cat,Maine Coon,TBIL,0.2,mg/dL,2025-08-04,Riverside Veterinary Center
+SMP-439902-0097,ANM-74042-097,rabbit,Netherland Dwarf,BUN,45.2,mg/dL,2026-09-10,West Valley Pet Care
+SMP-561124-0949,ANM-18950-949,hamster,Roborovski,AST,660.8,U/L,2025-10-05,Riverside Veterinary Center
+SMP-332360-0463,ANM-63005-463,cat,Mixed,CHOL,217.2,mg/dL,2025-11-07,Northside Animal Hospital
+SMP-633590-0600,ANM-45838-600,cat,Domestic Shorthair,TRIG,318.6,mg/dL,2025-03-10,Eastside Veterinary Group
+SMP-350132-0399,ANM-26544-399,ferret,Mixed,CHOL,282.6,mg/dL,2025-05-30,Eastside Veterinary Group
+SMP-219346-0886,ANM-55242-886,cat,Maine Coon,CBC,11493.16,cells/µL,2025-02-24,Lakeside Pet Hospital
+SMP-155164-0877,ANM-30392-877,hamster,Roborovski,WBC,7724.6,cells/µL,2024-12-29,West Valley Pet Care
+SMP-377501-0519,ANM-96563-519,dog,Bulldog,ALT,28.4,U/L,2026-09-03,Hilltop Animal Clinic
+SMP-220944-0266,ANM-44237-266,dog,Bulldog,HCT,32.6,%,2025-12-15,Northside Animal Hospital
+SMP-626169-0713,ANM-45720-713,dog,Poodle,CBC,4513.05,cells/µL,2026-08-10,Downtown Vet Clinic
+SMP-197923-0310,ANM-40784-310,guinea_pig,Mixed,PLT,228571.42,cells/µL,2025-06-18,South County Animal Clinic
+SMP-377405-0531,ANM-91927-531,dog,Mixed,ALP,94.1,U/L,2026-04-22,Riverside Veterinary Center
+SMP-809176-0721,ANM-98395-721,guinea_pig,Mixed,BUN,41.0,mg/dL,2025-02-05,West Valley Pet Care
+SMP-565230-0656,ANM-31805-656,ferret,Angora,WBC,14050.02,cells/µL,2025-11-15,Central Veterinary Clinic
+SMP-413685-0680,ANM-93746-680,rabbit,Mixed,ALT,38.3,U/L,2026-10-26,Downtown Vet Clinic
+SMP-242291-0382,ANM-70515-382,guinea_pig,Abyssinian,HDL,80.5,mg/dL,2026-02-10,Metro Pet Hospital
+SMP-783823-0154,ANM-80855-154,dog,Mixed,FT4,1.7,ng/dL,2025-08-07,Lakeside Pet Hospital
+SMP-346174-0650,ANM-92727-650,rabbit,Netherland Dwarf,TSH,2.7,mIU/L,2026-11-19,Downtown Vet Clinic
+SMP-974244-0204,ANM-81200-204,ferret,Angora,TRIG,335.1,mg/dL,2026-08-04,West Valley Pet Care
+SMP-132146-0868,ANM-22026-868,cat,Maine Coon,TSH,1.8,mIU/L,2026-04-22,Downtown Vet Clinic
+SMP-215266-0782,ANM-96646-782,ferret,Mixed,RBC,3.96,million/µL,2025-08-18,Metro Pet Hospital
+SMP-963874-0738,ANM-70852-738,dog,Mixed,ALP,56.8,U/L,2025-08-23,Metro Pet Hospital
+SMP-646781-0799,ANM-49535-799,hamster,Syrian,ALT,73.0,U/L,2026-01-10,Hilltop Animal Clinic
+SMP-214351-0795,ANM-69245-795,rabbit,Mini Rex,VITD,13.6,ng/mL,2025-01-13,Downtown Vet Clinic
+SMP-340044-0552,ANM-98381-552,dog,German Shepherd,TBIL,0.8,mg/dL,2025-04-02,Northside Animal Hospital
+SMP-410636-0484,ANM-39816-484,guinea_pig,American,CHOL,189.8,mg/dL,2025-03-29,Hilltop Animal Clinic
+SMP-234628-0107,ANM-96474-107,rabbit,Netherland Dwarf,TRIG,387.8,mg/dL,2025-11-08,South County Animal Clinic
+SMP-427704-0827,ANM-97177-827,dog,Beagle,LDL,55.0,mg/dL,2026-06-14,South County Animal Clinic
+SMP-269430-0225,ANM-67912-225,guinea_pig,Mixed,ALT,16.9,U/L,2024-12-13,Northside Animal Hospital
+SMP-899649-0851,ANM-46512-851,rabbit,Mini Rex,RBC,4.61,million/µL,2025-03-18,Central Veterinary Clinic
+SMP-513160-0378,ANM-87580-378,rabbit,Netherland Dwarf,TSH,0.9,mIU/L,2025-03-11,Downtown Vet Clinic
+SMP-849014-0972,ANM-21053-972,guinea_pig,American,GLU,3054.6,mg/dL,2025-05-30,Eastside Veterinary Group
+SMP-768854-0492,ANM-74340-492,guinea_pig,American,ALT,18.1,U/L,2026-07-09,Metro Pet Hospital
+SMP-426147-0408,ANM-24168-408,ferret,Standard,ALP,94.9,U/L,2026-10-01,Northside Animal Hospital
+SMP-542666-0074,ANM-88172-074,guinea_pig,Peruvian,LDL,189.7,mg/dL,2026-08-05,South County Animal Clinic
+SMP-528361-0524,ANM-69048-524,rabbit,Holland Lop,FT4,0.9,ng/dL,2025-10-06,Central Veterinary Clinic
+SMP-578975-0603,ANM-82255-603,ferret,Mixed,CREA,1.7,mg/dL,2025-11-05,Metro Pet Hospital
+SMP-895667-0016,ANM-30926-016,cat,Mixed,AST,35.0,U/L,2025-02-11,Hilltop Animal Clinic
+SMP-555673-0270,ANM-55309-270,rabbit,Holland Lop,RBC,5.17,million/µL,2025-11-01,South County Animal Clinic
+SMP-123005-0689,ANM-96275-689,rabbit,Mixed,LDL,39.2,mg/dL,2026-06-30,West Valley Pet Care
+SMP-808446-0303,ANM-38010-303,cat,Domestic Shorthair,AST,27.6,U/L,2025-12-20,West Valley Pet Care
+SMP-841666-0431,ANM-30052-431,cat,Siamese,CBC,19355.32,cells/µL,2026-08-03,Hilltop Animal Clinic
+SMP-498855-0511,ANM-69049-511,hamster,Syrian,TRIG,436.8,mg/dL,2026-11-22,Hilltop Animal Clinic
+SMP-175576-0907,ANM-62044-907,guinea_pig,Peruvian,FT4,1.9,ng/dL,not-a-date,Lakeside Pet Hospital
+SMP-392477-0442,ANM-69087-442,guinea_pig,Abyssinian,CBC,17323.26,cells/µL,2026-04-09,Northside Animal Hospital
+SMP-596249-0467,ANM-82544-467,dog,German Shepherd,BUN,8.9,mg/dL,2025-09-16,Hilltop Animal Clinic
+SMP-590785-0077,ANM-79352-077,hamster,Dwarf,TBIL,0.5,mg/dL,2024-12-06,Riverside Veterinary Center
+SMP-986088-0633,ANM-67711-633,guinea_pig,Abyssinian,VITD,9.0,ng/mL,2025-12-27,Eastside Veterinary Group
+SMP-782535-0819,ANM-82264-819,ferret,Standard,FT4,1.4,ng/dL,2025-11-11,Eastside Veterinary Group
+SMP-131244-0007,ANM-22280-007,dog,Poodle,BUN,25.7,mg/dL,2026-07-27,Riverside Veterinary Center
+SMP-665427-0131,ANM-27342-131,ferret,Standard,HGB,12.5,g/dL,2025-06-01,West Valley Pet Care
+SMP-589710-0140,ANM-17100-140,dog,German Shepherd,ALT,18.3,U/L,2025-10-01,Downtown Vet Clinic
+SMP-499534-0730,ANM-93695-730,dog,Labrador,VITD,53.3,ng/mL,2026-06-24,Lakeside Pet Hospital
+SMP-763984-0929,ANM-24945-929,rabbit,Holland Lop,VITD,9.5,invalid_unit_xyz,2025-02-09,West Valley Pet Care
+SMP-392004-0129,ANM-97684-129,guinea_pig,Peruvian,ALP,81.1,U/L,2025-05-17,Metro Pet Hospital
+SMP-777568-0142,ANM-22899-142,rabbit,Mixed,TRIG,173.5,mg/dL,2025-03-06,Central Veterinary Clinic
+SMP-430876-0475,ANM-25670-475,guinea_pig,American,GLU,83.9,mg/dL,2026-11-25,Riverside Veterinary Center
+SMP-792094-0258,ANM-35313-258,ferret,Standard,HCT,34.4,%,2025-02-26,Hilltop Animal Clinic
+SMP-557409-0909,ANM-12456-909,dog,Beagle,ALT,846.9,U/L,2026-07-15,Metro Pet Hospital
+SMP-802729-0042,ANM-44993-042,guinea_pig,Abyssinian,BUN,44.4,mg/dL,2026-09-15,Hilltop Animal Clinic
+SMP-941204-0248,ANM-97806-248,cat,Maine Coon,PLT,286403.82,cells/µL,2026-04-10,Lakeside Pet Hospital
+SMP-315173-0772,ANM-18992-772,hamster,Mixed,CHOL,118.4,mg/dL,2026-04-19,Eastside Veterinary Group
+SMP-539898-0013,ANM-38893-013,ferret,Standard,TSH,1.1,mIU/L,2025-11-08,South County Animal Clinic
+SMP-602248-0802,ANM-62640-802,cat,Siamese,AST,45.6,U/L,2025-02-13,Riverside Veterinary Center
+SMP-865179-0026,ANM-70217-026,cat,Siamese,VITD,33.0,ng/mL,2026-06-19,Lakeside Pet Hospital
+SMP-437758-0807,ANM-89730-807,dog,Mixed,RBC,5.02,million/µL,2026-10-31,Downtown Vet Clinic
+SMP-265840-0086,ANM-69470-086,dog,Mixed,AST,57.6,U/L,2026-04-05,South County Animal Clinic
+SMP-667296-0648,ANM-14705-648,cat,Mixed,CHOL,129.6,mg/dL,2025-04-01,South County Animal Clinic
+SMP-885884-0242,ANM-30257-242,rabbit,Mixed,RBC,5.49,million/µL,2025-07-22,Downtown Vet Clinic
+SMP-355709-0443,ANM-70910-443,dog,German Shepherd,HCT,42.6,%,2025-11-14,Central Veterinary Clinic
+SMP-335615-0596,ANM-24871-596,cat,Mixed,RBC,4.83,million/µL,2026-07-23,Northside Animal Hospital
+SMP-147549-0742,ANM-14877-742,cat,Maine Coon,WBC,4685.39,cells/µL,2025-10-08,Northside Animal Hospital
+SMP-612311-0457,ANM-82768-457,hamster,Dwarf,GLU,238.1,mg/dL,2024-12-02,Riverside Veterinary Center
+SMP-293319-0497,ANM-16734-497,cat,Ragdoll,LDL,57.2,mg/dL,2025-05-07,Riverside Veterinary Center
+SMP-456778-0018,ANM-46421-018,ferret,Mixed,BUN,24.3,mg/dL,2025-04-13,Riverside Veterinary Center
+SMP-407757-0085,ANM-66985-085,ferret,Standard,PLT,199325.24,cells/µL,2025-01-21,Downtown Vet Clinic
+SMP-946432-0853,ANM-66244-853,ferret,Angora,PLT,253640.22,cells/µL,2026-05-09,Lakeside Pet Hospital
+SMP-697530-0444,ANM-89997-444,ferret,Mixed,VITD,75.0,ng/mL,2025-07-25,Hilltop Animal Clinic
+SMP-346629-0180,ANM-62923-180,ferret,Standard,CREA,1.2,mg/dL,2026-08-23,Northside Animal Hospital
+SMP-320861-0215,ANM-54942-215,hamster,Syrian,HCT,36.9,%,2026-07-06,West Valley Pet Care
+SMP-499889-0686,ANM-84963-686,hamster,Roborovski,BUN,25.9,mg/dL,2026-08-03,Hilltop Animal Clinic
+SMP-232915-0789,ANM-65176-789,guinea_pig,American,TBIL,0.8,mg/dL,2025-06-03,Eastside Veterinary Group
+SMP-885408-0391,ANM-80702-391,hamster,Mixed,PLT,389446.44,cells/µL,2025-06-22,Metro Pet Hospital
+SMP-468203-0262,ANM-94080-262,hamster,Syrian,ALP,67.2,U/L,2025-08-26,Central Veterinary Clinic
+SMP-656968-0663,ANM-64008-663,cat,Domestic Shorthair,GLU,112.4,mg/dL,2025-08-21,Central Veterinary Clinic
+SMP-470858-0240,ANM-83385-240,rabbit,Netherland Dwarf,ALP,123.2,U/L,2025-04-29,Downtown Vet Clinic
+SMP-833442-0403,ANM-43586-403,hamster,Mixed,AST,15.8,U/L,2026-05-05,Downtown Vet Clinic
+SMP-636265-0273,ANM-25157-273,cat,Ragdoll,TBIL,1.1,mg/dL,2026-09-06,South County Animal Clinic
+SMP-114338-0594,ANM-82384-594,guinea_pig,Peruvian,GLU,221.6,mg/dL,2025-02-09,Northside Animal Hospital
+SMP-993085-0440,ANM-42177-440,ferret,Mixed,HCT,42.2,%,2025-05-25,Central Veterinary Clinic
+SMP-936587-0450,ANM-43862-450,guinea_pig,Abyssinian,TBIL,1.5,mg/dL,2026-04-14,South County Animal Clinic
+SMP-970813-0714,ANM-31567-714,cat,Domestic Shorthair,HDL,82.4,mg/dL,2026-09-16,Northside Animal Hospital
+SMP-674553-0296,ANM-10053-296,dog,Mixed,RBC,6.22,million/µL,2025-03-30,Lakeside Pet Hospital
+SMP-146542-0276,ANM-67154-276,rabbit,Mini Rex,ALP,144.1,U/L,2025-12-17,Hilltop Animal Clinic
+SMP-115582-0784,ANM-56955-784,hamster,Dwarf,RBC,6.23,million/µL,2025-10-10,Riverside Veterinary Center
+SMP-766563-0039,ANM-57819-039,ferret,Standard,TRIG,346.5,mg/dL,2025-02-08,Northside Animal Hospital
+SMP-991597-0417,ANM-99687-417,guinea_pig,American,WBC,5936.81,cells/µL,2026-10-17,Riverside Veterinary Center
+SMP-177449-0678,ANM-67898-678,cat,Siamese,ALT,46.2,U/L,2026-03-30,Central Veterinary Clinic
+SMP-899787-0517,ANM-37235-517,rabbit,Netherland Dwarf,HGB,14.3,g/dL,2026-10-20,Hilltop Animal Clinic
+SMP-161733-0125,ANM-40007-125,hamster,Roborovski,BUN,30.0,mg/dL,2025-06-20,Eastside Veterinary Group
+SMP-682789-0453,ANM-11330-453,guinea_pig,Mixed,RBC,5.43,million/µL,2025-12-27,Downtown Vet Clinic
+SMP-335552-0312,ANM-36100-312,rabbit,Netherland Dwarf,TSH,0.8,mIU/L,2025-12-31,South County Animal Clinic
+SMP-287241-0267,ANM-86099-267,ferret,Standard,LDL,36.7,mg/dL,2024-12-07,Hilltop Animal Clinic
+SMP-827659-0352,ANM-30028-352,rabbit,Holland Lop,HDL,87.8,mg/dL,2025-09-16,West Valley Pet Care
+SMP-704238-0557,ANM-15273-557,guinea_pig,Mixed,CHOL,116.5,mg/dL,2025-05-31,Lakeside Pet Hospital
+SMP-367271-0828,ANM-59060-828,hamster,Mixed,PLT,309775.13,cells/µL,2025-05-03,Central Veterinary Clinic
+SMP-163556-0143,ANM-62772-143,ferret,Standard,VITD,76.1,ng/mL,2026-05-03,Eastside Veterinary Group
+SMP-213668-0269,ANM-88193-269,rabbit,Holland Lop,CHOL,257.8,mg/dL,2025-02-07,Metro Pet Hospital
+SMP-930884-0628,ANM-95461-628,guinea_pig,American,TSH,4.2,mIU/L,2025-04-19,Eastside Veterinary Group
+SMP-270555-0040,ANM-58520-040,guinea_pig,Peruvian,WBC,12607.11,cells/µL,2026-08-12,Eastside Veterinary Group
+SMP-840734-0353,ANM-38043-353,ferret,Angora,BUN,39.4,mg/dL,2025-11-22,Central Veterinary Clinic
+SMP-288073-0246,ANM-53540-246,dog,German Shepherd,WBC,6617.03,cells/µL,2026-04-29,West Valley Pet Care
+SMP-205409-0483,ANM-35443-483,ferret,Angora,HCT,36.1,%,2025-01-26,West Valley Pet Care
+SMP-482584-0707,ANM-27224-707,guinea_pig,American,ALT,56.4,U/L,2026-02-28,Downtown Vet Clinic
+SMP-373432-0188,ANM-36772-188,ferret,Angora,ALT,58.3,U/L,2025-08-21,South County Animal Clinic
+SMP-920391-0247,ANM-63964-247,rabbit,Netherland Dwarf,BUN,10.4,mg/dL,2025-07-10,Riverside Veterinary Center
+SMP-583863-0597,ANM-25396-597,dog,Labrador,AST,57.1,U/L,2026-10-11,West Valley Pet Care
+SMP-362801-0699,ANM-98835-699,guinea_pig,Peruvian,ALT,40.4,U/L,2024-12-28,West Valley Pet Care
+SMP-832052-0017,ANM-65392-017,rabbit,Mini Rex,HCT,36.2,%,2025-05-06,Lakeside Pet Hospital
+SMP-715643-0554,ANM-12719-554,guinea_pig,Peruvian,FT4,1.4,ng/dL,2026-06-08,Hilltop Animal Clinic
+SMP-306854-0936,ANM-32740-936,rabbit,Mini Rex,VITD,29.1,ng/mL,2026-09-28,
+SMP-817644-0651,ANM-47667-651,hamster,Mixed,FT4,0.8,ng/dL,2026-07-01,West Valley Pet Care
+SMP-789275-0865,ANM-62531-865,ferret,Mixed,CREA,0.8,mg/dL,2026-01-12,Riverside Veterinary Center
+SMP-713799-0811,ANM-81874-811,hamster,Syrian,TRIG,216.5,mg/dL,2025-07-05,Central Veterinary Clinic
+SMP-935012-0952,ANM-46002-952,cat,Persian,LDL,31.1,mg/dL,2026-04-18,
+SMP-393328-0754,ANM-14288-754,hamster,Roborovski,LDL,150.8,mg/dL,2025-12-06,Lakeside Pet Hospital
+SMP-163491-0762,ANM-62184-762,guinea_pig,Peruvian,TBIL,1.5,mg/dL,2026-10-07,Central Veterinary Clinic
+SMP-466643-0255,ANM-50001-255,cat,Domestic Shorthair,AST,35.5,U/L,2026-08-07,Lakeside Pet Hospital
+SMP-656711-0468,ANM-55056-468,hamster,Mixed,TSH,0.8,mIU/L,2026-09-01,Metro Pet Hospital
+SMP-314353-0895,ANM-49507-895,ferret,Angora,PLT,247635.77,cells/µL,2025-03-14,Downtown Vet Clinic
+SMP-899213-0477,ANM-34267-477,guinea_pig,Abyssinian,AST,25.0,U/L,2025-03-24,Eastside Veterinary Group
+SMP-773971-0381,ANM-66179-381,dog,Beagle,HCT,54.4,%,2026-06-23,Riverside Veterinary Center
+SMP-802685-0567,ANM-23710-567,guinea_pig,Abyssinian,WBC,7412.25,cells/µL,2026-03-15,Northside Animal Hospital
+SMP-402218-0571,ANM-96846-571,rabbit,Mini Rex,CREA,1.1,mg/dL,2026-01-08,South County Animal Clinic
+SMP-170394-0830,ANM-21957-830,cat,Maine Coon,PLT,310293.55,cells/µL,2025-04-14,West Valley Pet Care
+SMP-810250-0411,ANM-59192-411,ferret,Mixed,RBC,6.12,million/µL,2026-07-18,Metro Pet Hospital
+SMP-672092-0230,ANM-14722-230,cat,Ragdoll,ALP,37.2,U/L,2025-05-05,Lakeside Pet Hospital
+SMP-796503-0282,ANM-53279-282,cat,Persian,TSH,4.8,mIU/L,2025-08-08,Eastside Veterinary Group
+SMP-391668-0561,ANM-33788-561,dog,Bulldog,CREA,0.7,mg/dL,2025-03-15,Downtown Vet Clinic
+SMP-881886-0791,ANM-18330-791,rabbit,Netherland Dwarf,HCT,53.9,%,2026-11-20,Lakeside Pet Hospital
+SMP-710805-0232,ANM-82420-232,rabbit,Netherland Dwarf,WBC,7219.75,cells/µL,2025-04-19,Lakeside Pet Hospital
+SMP-720148-0953,ANM-17362-953,ferret,Angora,FT4,112.6,ng/dL,2025-06-26,Lakeside Pet Hospital
+SMP-192337-0574,ANM-51224-574,rabbit,Netherland Dwarf,TRIG,183.8,mg/dL,2025-05-14,Hilltop Animal Clinic
+SMP-628313-0796,ANM-39038-796,hamster,Mixed,WBC,10736.09,cells/µL,2026-09-18,South County Animal Clinic
+SMP-317220-0774,ANM-86858-774,hamster,Syrian,HDL,29.2,mg/dL,2025-12-12,Hilltop Animal Clinic
+SMP-723948-0540,ANM-84607-540,hamster,Dwarf,HCT,43.0,%,2025-09-02,Central Veterinary Clinic
+SMP-255287-0233,ANM-66333-233,cat,Mixed,GLU,170.5,mg/dL,2026-08-13,Metro Pet Hospital
+SMP-327823-0756,ANM-68115-756,dog,Beagle,CHOL,121.3,mg/dL,2025-11-06,West Valley Pet Care
+SMP-121869-0916,ANM-52568-916,guinea_pig,Abyssinian,VITD,29.0,invalid_unit_xyz,2026-06-29,Central Veterinary Clinic
+SMP-195325-0070,ANM-16175-070,rabbit,Mini Rex,CREA,1.7,mg/dL,2026-08-13,Riverside Veterinary Center
+SMP-835911-0043,ANM-99593-043,dog,Labrador,TSH,3.4,mIU/L,2025-05-27,Central Veterinary Clinic
+SMP-780776-0740,ANM-63516-740,dog,Mixed,HGB,15.3,g/dL,2026-11-29,Metro Pet Hospital
+SMP-449759-0223,ANM-27146-223,rabbit,Mini Rex,RBC,3.7,million/µL,2026-02-23,Downtown Vet Clinic
+SMP-547470-0336,ANM-81810-336,rabbit,Mini Rex,TSH,3.2,mIU/L,2025-03-12,Lakeside Pet Hospital
+SMP-134225-0527,ANM-40340-527,cat,Ragdoll,HDL,70.6,mg/dL,2025-02-27,Riverside Veterinary Center
+SMP-330080-0369,ANM-45774-369,cat,Ragdoll,LDL,85.3,mg/dL,2025-01-22,Hilltop Animal Clinic
+SMP-930555-0073,ANM-99192-073,rabbit,Holland Lop,AST,58.3,U/L,2026-02-19,Metro Pet Hospital
+SMP-329258-0008,ANM-40495-008,hamster,Roborovski,RBC,5.99,million/µL,2025-03-08,Metro Pet Hospital
+,ANM-99277-944,rabbit,Holland Lop,RBC,6.33,million/µL,2025-06-18,Northside Animal Hospital
+SMP-943298-0718,ANM-25095-718,dog,Mixed,WBC,4660.73,cells/µL,2025-02-07,West Valley Pet Care
+SMP-534303-0884,ANM-45804-884,ferret,Angora,HGB,16.4,g/dL,2025-05-12,Riverside Veterinary Center
+SMP-329974-0068,ANM-28131-068,hamster,Dwarf,CHOL,285.2,mg/dL,2026-04-03,West Valley Pet Care
+SMP-665158-0064,ANM-44438-064,dog,Labrador,CBC,19065.87,cells/µL,2024-12-24,West Valley Pet Care
+SMP-284171-0710,ANM-36318-710,hamster,Dwarf,GLU,244.5,mg/dL,2025-06-14,Eastside Veterinary Group
+SMP-900177-0558,ANM-32962-558,cat,Persian,VITD,11.3,ng/mL,2026-09-12,Lakeside Pet Hospital
+SMP-363626-0078,ANM-82512-078,hamster,Dwarf,CBC,9191.77,cells/µL,2026-09-21,Metro Pet Hospital
+SMP-351516-0521,ANM-32782-521,ferret,Angora,VITD,17.4,ng/mL,2026-07-12,Eastside Veterinary Group
+SMP-925013-0769,ANM-53713-769,ferret,Mixed,WBC,13117.68,cells/µL,2026-01-27,Hilltop Animal Clinic
+SMP-751332-0196,ANM-83792-196,rabbit,Mixed,ALT,22.3,U/L,2026-07-19,Lakeside Pet Hospital
+SMP-550797-0887,ANM-24534-887,ferret,Angora,TSH,4.0,mIU/L,2026-01-28,South County Animal Clinic
+SMP-100599-0096,ANM-88504-096,rabbit,Mixed,CREA,0.6,mg/dL,2026-02-12,Eastside Veterinary Group
+SMP-591081-0719,ANM-19869-719,rabbit,Mixed,AST,57.8,U/L,2026-03-02,Northside Animal Hospital
+SMP-583550-0672,ANM-93611-672,hamster,Roborovski,BUN,37.1,mg/dL,2024-12-05,South County Animal Clinic
+SMP-156837-0580,ANM-34586-580,hamster,Dwarf,GLU,155.0,mg/dL,2026-10-01,West Valley Pet Care
+SMP-736553-0696,ANM-56179-696,hamster,Dwarf,AST,10.9,U/L,2026-11-27,Eastside Veterinary Group
+SMP-755788-0583,ANM-67939-583,dog,Beagle,TBIL,0.9,mg/dL,2025-09-12,West Valley Pet Care
+SMP-708093-0613,ANM-96499-613,cat,Domestic Shorthair,VITD,44.5,ng/mL,2026-12-01,Metro Pet Hospital
+SMP-203996-0817,ANM-24996-817,ferret,Angora,WBC,4238.7,cells/µL,2025-06-16,South County Animal Clinic
+SMP-199096-0986,ANM-83133-986,ferret,Mixed,HCT,52.9,%,not-a-date,Northside Animal Hospital
+SMP-156213-0503,ANM-29887-503,ferret,Angora,LDL,131.5,mg/dL,2025-03-16,Riverside Veterinary Center
+SMP-109767-0195,ANM-70068-195,guinea_pig,American,ALT,50.6,U/L,2026-07-20,Northside Animal Hospital
+SMP-972176-0831,ANM-21188-831,ferret,Mixed,VITD,24.8,ng/mL,2024-12-29,Metro Pet Hospital
+SMP-280941-0974,ANM-15130-974,ferret,Mixed,FT4,0.8,ng/dL,not-a-date,Central Veterinary Clinic
+SMP-618392-0320,ANM-62383-320,rabbit,Mixed,LDL,83.4,mg/dL,2026-02-19,Eastside Veterinary Group
+SMP-172132-0201,ANM-42018-201,guinea_pig,Peruvian,HGB,15.4,g/dL,2025-01-12,South County Animal Clinic
+SMP-563246-0302,ANM-67954-302,cat,Mixed,ALP,108.9,U/L,2026-08-17,Downtown Vet Clinic
+SMP-811875-0982,ANM-88366-982,dog,Poodle,HCT,39.6,invalid_unit_xyz,2025-01-06,Downtown Vet Clinic
+SMP-743378-0856,ANM-98470-856,cat,Domestic Shorthair,CBC,19945.89,cells/µL,2025-10-18,Metro Pet Hospital
+SMP-540226-0871,ANM-69460-871,cat,Siamese,CREA,1.8,mg/dL,2025-12-02,West Valley Pet Care
+SMP-172965-0866,ANM-28595-866,hamster,Syrian,ALP,114.1,U/L,2026-03-07,Eastside Veterinary Group
+SMP-779172-0598,ANM-30181-598,guinea_pig,Mixed,FT4,1.3,ng/dL,2025-11-05,Riverside Veterinary Center
+SMP-773918-0857,ANM-82972-857,guinea_pig,Abyssinian,TBIL,0.8,mg/dL,2024-12-11,Northside Animal Hospital
+SMP-639593-0577,ANM-10150-577,cat,Siamese,TSH,0.3,mIU/L,2025-10-08,Central Veterinary Clinic
+SMP-366314-0673,ANM-70236-673,guinea_pig,Peruvian,CHOL,191.8,mg/dL,2026-04-22,Hilltop Animal Clinic
+SMP-631756-0286,ANM-50538-286,ferret,Mixed,HGB,16.8,g/dL,2026-02-13,Northside Animal Hospital
+SMP-829308-0360,ANM-12560-360,hamster,Roborovski,AST,18.1,U/L,2025-03-10,South County Animal Clinic
+SMP-626690-0631,ANM-87356-631,guinea_pig,Abyssinian,PLT,356194.78,cells/µL,2025-05-20,Northside Animal Hospital
+SMP-662275-0027,ANM-26361-027,dog,Beagle,LDL,85.1,mg/dL,2026-11-12,Northside Animal Hospital
+SMP-255539-0808,ANM-18609-808,guinea_pig,Abyssinian,FT4,1.9,ng/dL,2025-05-16,South County Animal Clinic
+SMP-789786-0859,ANM-45054-859,rabbit,Netherland Dwarf,ALP,57.2,U/L,2026-05-16,Hilltop Animal Clinic
+SMP-355400-0770,ANM-26505-770,hamster,Roborovski,FT4,0.8,ng/dL,2024-12-07,Metro Pet Hospital
+SMP-392075-0150,ANM-70637-150,rabbit,Mixed,FT4,0.9,ng/dL,2024-12-26,South County Animal Clinic
+SMP-192410-0919,ANM-67240-919,rabbit,Mixed,AST,608.0,U/L,2025-08-14,Central Veterinary Clinic
+SMP-883300-0065,ANM-86622-065,dog,Mixed,TSH,2.0,mIU/L,2025-05-15,West Valley Pet Care
+SMP-869440-0433,ANM-78386-433,rabbit,Netherland Dwarf,TSH,2.1,mIU/L,2025-06-03,Metro Pet Hospital
+SMP-882824-0717,ANM-54396-717,ferret,Angora,ALP,81.1,U/L,2026-08-05,Northside Animal Hospital
+SMP-910891-0261,ANM-46585-261,ferret,Angora,TRIG,404.3,mg/dL,2025-04-05,Central Veterinary Clinic
+SMP-254511-0313,ANM-13201-313,guinea_pig,Mixed,ALT,21.7,U/L,2025-09-03,Metro Pet Hospital
+SMP-157443-0894,ANM-11007-894,dog,Bulldog,TRIG,318.4,mg/dL,2025-08-14,West Valley Pet Care
+SMP-320392-0298,ANM-66346-298,dog,Beagle,CHOL,170.6,mg/dL,2025-04-26,Riverside Veterinary Center
+SMP-579123-0635,ANM-12011-635,dog,Bulldog,HGB,14.6,g/dL,2025-07-17,West Valley Pet Care
+SMP-632496-0176,ANM-20500-176,guinea_pig,American,LDL,152.8,mg/dL,2025-10-08,West Valley Pet Care
+SMP-938722-0367,ANM-89069-367,dog,Bulldog,GLU,128.4,mg/dL,2026-06-29,Riverside Veterinary Center
+SMP-185544-0880,ANM-45665-880,hamster,Roborovski,ALP,52.5,U/L,2026-03-07,Eastside Veterinary Group
+SMP-976638-0155,ANM-11934-155,rabbit,Mini Rex,TRIG,498.6,mg/dL,2025-09-11,Hilltop Animal Clinic
+SMP-515032-0690,ANM-45976-690,rabbit,Mixed,GLU,296.8,mg/dL,2025-08-20,West Valley Pet Care
+SMP-736745-0406,ANM-25012-406,ferret,Angora,TRIG,369.9,mg/dL,2025-10-22,South County Animal Clinic
+SMP-106402-0863,ANM-33777-863,cat,Persian,HDL,96.9,mg/dL,2025-08-19,Hilltop Animal Clinic
+SMP-DUPLICATE-0001,ANM-55015-971,cat,Persian,VITD,6.0,ng/mL,2024-12-21,Northside Animal Hospital
+SMP-632929-0606,ANM-27892-606,dog,Mixed,CREA,1.7,mg/dL,2026-10-03,Hilltop Animal Clinic
+SMP-322423-0449,ANM-56507-449,rabbit,Netherland Dwarf,BUN,40.8,mg/dL,2026-09-12,Metro Pet Hospital
+SMP-678805-0522,ANM-19838-522,dog,Beagle,GLU,137.7,mg/dL,2026-02-17,Downtown Vet Clinic
+SMP-182804-0667,ANM-89887-667,rabbit,Netherland Dwarf,TSH,1.1,mIU/L,2026-03-12,Northside Animal Hospital
+SMP-432043-0646,ANM-92155-646,hamster,Dwarf,FT4,0.9,ng/dL,2025-08-29,West Valley Pet Care
+SMP-217308-0228,ANM-19862-228,rabbit,Netherland Dwarf,CHOL,174.9,mg/dL,2026-06-28,Hilltop Animal Clinic
+SMP-284229-0901,ANM-26932-901,dog,Labrador,HGB,17.5,g/dL,not-a-date,Lakeside Pet Hospital
+SMP-462351-0679,ANM-87014-679,guinea_pig,Peruvian,VITD,56.1,ng/mL,2026-11-05,Hilltop Animal Clinic
+SMP-630458-0199,ANM-44760-199,cat,Mixed,HCT,48.1,%,2025-10-21,Lakeside Pet Hospital
+SMP-542374-0149,ANM-34050-149,cat,Domestic Shorthair,BUN,7.7,mg/dL,2026-01-21,Downtown Vet Clinic
+SMP-557592-0272,ANM-89457-272,dog,Beagle,AST,43.2,U/L,2025-12-08,South County Animal Clinic
+SMP-975136-0231,ANM-58393-231,ferret,Standard,AST,30.5,U/L,2025-01-19,Riverside Veterinary Center
+SMP-500156-0076,ANM-88104-076,ferret,Angora,ALP,82.4,U/L,2025-06-26,Northside Animal Hospital
+SMP-833723-0544,ANM-62757-544,hamster,Syrian,RBC,5.33,million/µL,2026-06-16,Hilltop Animal Clinic
+SMP-166613-0075,ANM-60432-075,hamster,Roborovski,PLT,113390.02,cells/µL,2025-03-31,Riverside Veterinary Center
+SMP-332335-0926,ANM-53655-926,ferret,Angora,CREA,1.0,,2026-06-13,South County Animal Clinic
+SMP-770487-0000,ANM-24592-000,dog,Poodle,HGB,12.2,g/dL,2026-04-17,West Valley Pet Care
+SMP-824161-0414,ANM-92213-414,guinea_pig,Abyssinian,TSH,1.5,mIU/L,2025-12-12,West Valley Pet Care
+SMP-329471-0325,ANM-33053-325,ferret,Angora,RBC,5.5,million/µL,2024-12-05,Northside Animal Hospital
+SMP-576786-0386,ANM-52840-386,dog,Labrador,ALT,30.9,U/L,2025-03-24,Northside Animal Hospital
+SMP-621841-0670,ANM-86435-670,dog,Mixed,LDL,162.7,mg/dL,2025-01-02,Central Veterinary Clinic
+SMP-196126-0765,ANM-96870-765,cat,Mixed,TRIG,65.0,mg/dL,2026-06-07,Lakeside Pet Hospital
+SMP-227324-0589,ANM-13783-589,ferret,Mixed,ALT,52.2,U/L,2026-04-25,Metro Pet Hospital
+SMP-214975-0071,ANM-30033-071,guinea_pig,Abyssinian,WBC,5394.87,cells/µL,2025-08-17,Metro Pet Hospital
+SMP-729577-0418,ANM-25866-418,cat,Ragdoll,TRIG,132.1,mg/dL,2026-10-05,West Valley Pet Care
+SMP-862569-0798,ANM-96363-798,rabbit,Mini Rex,AST,43.6,U/L,2026-04-05,Northside Animal Hospital
+SMP-203831-0752,ANM-74139-752,ferret,Standard,TSH,1.2,mIU/L,2025-03-02,South County Animal Clinic
+SMP-108491-0691,ANM-84177-691,ferret,Standard,AST,48.9,U/L,2025-07-20,Metro Pet Hospital
+SMP-760626-0590,ANM-89806-590,dog,Poodle,HCT,36.2,%,2025-12-02,Riverside Veterinary Center
+SMP-550961-0821,ANM-69186-821,hamster,Syrian,HDL,60.1,mg/dL,2026-07-12,Hilltop Animal Clinic
+SMP-593554-0253,ANM-39154-253,guinea_pig,American,RBC,4.23,million/µL,2025-04-07,Riverside Veterinary Center
+SMP-691912-0945,ANM-94278-945,hamster,Mixed,CREA,0.8,invalid_unit_xyz,2025-06-11,Eastside Veterinary Group
+SMP-555052-0653,ANM-22903-653,hamster,Roborovski,ALT,71.5,U/L,2026-03-06,Riverside Veterinary Center
+SMP-397005-0888,ANM-98895-888,hamster,Syrian,TSH,2.2,mIU/L,2024-12-24,West Valley Pet Care
+SMP-171951-0394,ANM-95426-394,rabbit,Netherland Dwarf,BUN,31.2,mg/dL,2025-04-24,Central Veterinary Clinic
+SMP-988432-0848,ANM-24184-848,guinea_pig,Abyssinian,CREA,0.7,mg/dL,2025-06-29,Riverside Veterinary Center
+SMP-831059-0416,ANM-49529-416,dog,German Shepherd,VITD,20.5,ng/mL,2026-08-20,Downtown Vet Clinic
+SMP-130353-0658,ANM-16028-658,cat,Persian,CREA,2.0,mg/dL,2025-09-04,Metro Pet Hospital
+SMP-643623-0581,ANM-57419-581,dog,Labrador,BUN,46.5,mg/dL,2025-06-17,Riverside Veterinary Center
+SMP-651640-0790,ANM-24896-790,ferret,Angora,HCT,49.9,%,2025-05-22,South County Animal Clinic
+SMP-338968-0035,ANM-47930-035,dog,Labrador,CREA,1.8,mg/dL,2026-09-20,Lakeside Pet Hospital
+SMP-321494-0896,ANM-27987-896,dog,Labrador,TBIL,0.3,mg/dL,2026-04-12,Metro Pet Hospital
+SMP-147726-0489,ANM-17146-489,ferret,Mixed,LDL,124.9,mg/dL,2024-12-27,Downtown Vet Clinic
+SMP-897305-0654,ANM-93066-654,hamster,Mixed,HDL,23.0,mg/dL,2026-02-22,Riverside Veterinary Center
+SMP-755674-0090,ANM-49117-090,ferret,Mixed,HCT,30.1,%,2026-08-14,Riverside Veterinary Center
+SMP-688153-0227,ANM-11267-227,guinea_pig,Mixed,AST,30.8,U/L,2026-08-26,Metro Pet Hospital
+SMP-920652-0420,ANM-15383-420,hamster,Roborovski,FT4,1.0,ng/dL,2026-07-08,Lakeside Pet Hospital
+SMP-497887-0049,ANM-45382-049,hamster,Dwarf,HDL,24.6,mg/dL,2025-06-29,Northside Animal Hospital
+SMP-876962-0867,ANM-92991-867,dog,Bulldog,ALT,57.2,U/L,2025-12-16,Northside Animal Hospital
+SMP-592296-0639,ANM-44737-639,ferret,Angora,HDL,27.3,mg/dL,2025-05-23,Riverside Veterinary Center
+SMP-154909-0983,ANM-92691-983,guinea_pig,Abyssinian,CREA,-999.0,mg/dL,2025-09-21,South County Animal Clinic
+SMP-544920-0681,ANM-42780-681,cat,Persian,FT4,1.6,ng/dL,2026-04-18,Lakeside Pet Hospital
+SMP-364742-0498,ANM-72616-498,cat,Maine Coon,TRIG,326.0,mg/dL,2026-05-25,Riverside Veterinary Center
+SMP-112038-0079,ANM-99166-079,rabbit,Holland Lop,VITD,59.0,ng/mL,2026-01-28,Lakeside Pet Hospital
+SMP-992697-0177,ANM-34356-177,guinea_pig,Peruvian,RBC,4.52,million/µL,2024-12-22,Riverside Veterinary Center
+SMP-526117-0241,ANM-91351-241,dog,German Shepherd,RBC,3.97,million/µL,2025-03-09,Central Veterinary Clinic
+SMP-245095-0350,ANM-29769-350,dog,Bulldog,CBC,11592.56,cells/µL,2026-03-30,Eastside Veterinary Group
+SMP-800646-0445,ANM-59674-445,dog,Beagle,CBC,12377.94,cells/µL,2026-11-19,Central Veterinary Clinic
+SMP-971084-0441,ANM-21359-441,dog,Mixed,LDL,173.9,mg/dL,2025-01-16,Central Veterinary Clinic
+SMP-299367-0698,ANM-91381-698,hamster,Roborovski,LDL,58.4,mg/dL,2026-10-16,South County Animal Clinic
+SMP-803055-0748,ANM-80804-748,ferret,Standard,PLT,136243.89,cells/µL,2025-01-27,Downtown Vet Clinic
+SMP-757937-0703,ANM-94717-703,ferret,Angora,TBIL,1.2,mg/dL,2025-03-03,Central Veterinary Clinic
+SMP-468154-0932,ANM-94599-932,rabbit,Holland Lop,HCT,42.1,invalid_unit_xyz,2025-09-09,Lakeside Pet Hospital
+SMP-369452-0715,ANM-73156-715,ferret,Standard,BUN,25.6,mg/dL,2026-02-01,South County Animal Clinic
+SMP-509386-0162,ANM-44760-162,ferret,Angora,TRIG,87.1,mg/dL,2025-02-24,Downtown Vet Clinic
+SMP-870763-0249,ANM-42527-249,ferret,Angora,TSH,0.6,mIU/L,2026-10-19,Riverside Veterinary Center
+SMP-938742-0244,ANM-33206-244,guinea_pig,American,ALP,64.0,U/L,2025-01-06,Downtown Vet Clinic
+SMP-265056-0878,ANM-90981-878,dog,Poodle,TRIG,273.6,mg/dL,2026-01-12,Central Veterinary Clinic
+SMP-427110-0410,ANM-85470-410,guinea_pig,Mixed,ALP,134.4,U/L,2025-11-10,Riverside Veterinary Center
+SMP-822131-0543,ANM-49857-543,rabbit,Netherland Dwarf,AST,16.9,U/L,2026-07-18,West Valley Pet Care
+SMP-278240-0666,ANM-32946-666,hamster,Mixed,HDL,34.2,mg/dL,2025-08-03,Downtown Vet Clinic
+SMP-425845-0593,ANM-82199-593,dog,Labrador,HGB,16.6,g/dL,2026-04-18,West Valley Pet Care
+SMP-686075-0333,ANM-88047-333,cat,Maine Coon,PLT,276002.33,cells/µL,2026-10-06,Northside Animal Hospital
+SMP-273148-0109,ANM-44741-109,cat,Mixed,ALP,38.2,U/L,2025-02-02,Central Veterinary Clinic
+SMP-354646-0415,ANM-23356-415,cat,Mixed,BUN,39.4,mg/dL,2026-10-30,Riverside Veterinary Center
+SMP-926952-0777,ANM-88116-777,hamster,Roborovski,CBC,11743.25,cells/µL,2025-06-29,Hilltop Animal Clinic
+SMP-185131-0520,ANM-30585-520,cat,Siamese,HGB,16.5,g/dL,2025-04-08,Metro Pet Hospital
+SMP-608993-0130,ANM-38080-130,ferret,Angora,ALP,62.5,U/L,2026-03-19,Eastside Veterinary Group
+SMP-668969-0356,ANM-71069-356,ferret,Mixed,VITD,13.9,ng/mL,2026-08-24,Riverside Veterinary Center
+SMP-831076-0289,ANM-48752-289,guinea_pig,Peruvian,WBC,5829.34,cells/µL,2026-09-09,Metro Pet Hospital
+SMP-355135-0921,ANM-67104-921,cat,Persian,PLT,386037.75,cells/µL,not-a-date,Northside Animal Hospital
+SMP-DUPLICATE-0001,ANM-95990-994,cat,Maine Coon,RBC,6.1,million/µL,2025-07-18,Metro Pet Hospital
+SMP-247594-0720,ANM-39571-720,rabbit,Mini Rex,ALP,43.7,U/L,2025-10-18,Hilltop Animal Clinic
+SMP-508396-0359,ANM-86556-359,hamster,Mixed,HDL,31.9,mg/dL,2025-06-22,West Valley Pet Care
+SMP-560767-0976,ANM-78690-976,dog,Labrador,CREA,118.0,mg/dL,2025-02-05,Riverside Veterinary Center
+SMP-416950-0486,ANM-11854-486,ferret,Standard,VITD,13.2,ng/mL,2026-03-22,Metro Pet Hospital
+SMP-656329-0814,ANM-48652-814,rabbit,Holland Lop,HDL,37.5,mg/dL,2025-07-20,Eastside Veterinary Group
+SMP-969693-0030,ANM-92397-030,ferret,Angora,HCT,53.7,%,2026-06-15,South County Animal Clinic
+SMP-219629-0499,ANM-18564-499,dog,Poodle,TBIL,1.0,mg/dL,2026-05-13,Hilltop Animal Clinic
+SMP-725185-0876,ANM-21135-876,dog,Beagle,HCT,50.0,%,2025-07-30,Lakeside Pet Hospital
+SMP-800005-0332,ANM-79616-332,rabbit,Mini Rex,LDL,179.3,mg/dL,2025-05-16,Downtown Vet Clinic
+SMP-378258-0788,ANM-16868-788,rabbit,Netherland Dwarf,HGB,14.9,g/dL,2026-02-16,Hilltop Animal Clinic
+SMP-648177-0187,ANM-51467-187,cat,Domestic Shorthair,TSH,2.4,mIU/L,2025-12-13,Downtown Vet Clinic
+SMP-141337-0704,ANM-50492-704,dog,Poodle,VITD,13.1,ng/mL,2026-11-11,Central Veterinary Clinic
+SMP-452457-0372,ANM-97670-372,guinea_pig,Abyssinian,VITD,76.8,ng/mL,2026-02-19,Lakeside Pet Hospital
+SMP-812526-0264,ANM-80282-264,hamster,Mixed,VITD,39.7,ng/mL,2025-05-13,Central Veterinary Clinic
+SMP-299448-0147,ANM-80292-147,dog,Poodle,TRIG,139.7,mg/dL,2026-03-06,Downtown Vet Clinic
+SMP-824586-0229,ANM-29536-229,dog,Mixed,RBC,3.76,million/µL,2025-09-15,Northside Animal Hospital
+SMP-475190-0237,ANM-37535-237,dog,German Shepherd,ALP,134.4,U/L,2025-05-01,Riverside Veterinary Center
+SMP-897135-0481,ANM-78765-481,dog,Poodle,TSH,2.5,mIU/L,2024-12-06,Eastside Veterinary Group
+SMP-445824-0569,ANM-63955-569,dog,German Shepherd,WBC,3551.78,cells/µL,2025-11-24,Riverside Veterinary Center
+SMP-731661-0937,ANM-30036-937,hamster,Mixed,GLU,241.4,mg/dL,not-a-date,Downtown Vet Clinic
+SMP-260053-0829,ANM-72163-829,dog,German Shepherd,ALT,41.4,U/L,2025-08-06,Hilltop Animal Clinic
+SMP-480612-0099,ANM-50306-099,guinea_pig,Mixed,RBC,4.49,million/µL,2025-08-11,Riverside Veterinary Center
+SMP-874483-0479,ANM-73464-479,hamster,Dwarf,HDL,46.1,mg/dL,2026-02-17,Riverside Veterinary Center
+SMP-518098-0824,ANM-64524-824,rabbit,Holland Lop,CHOL,196.3,mg/dL,2025-07-29,Hilltop Animal Clinic
+SMP-901280-0897,ANM-43491-897,ferret,Angora,AST,45.5,U/L,2025-03-22,Riverside Veterinary Center
+SMP-485178-0760,ANM-81364-760,cat,Mixed,TSH,3.3,mIU/L,2025-10-29,Eastside Veterinary Group
+SMP-855731-0080,ANM-25014-080,ferret,Angora,ALT,32.8,U/L,2024-12-18,South County Animal Clinic
+SMP-666211-0546,ANM-74722-546,ferret,Angora,VITD,69.5,ng/mL,2026-09-04,Northside Animal Hospital
+SMP-487477-0202,ANM-47353-202,guinea_pig,Peruvian,FT4,0.8,ng/dL,2026-04-06,Hilltop Animal Clinic
+SMP-888295-0340,ANM-42406-340,rabbit,Mini Rex,FT4,1.7,ng/dL,2025-10-01,Downtown Vet Clinic
+SMP-122394-0768,ANM-16629-768,ferret,Standard,TRIG,48.8,mg/dL,2026-01-05,Downtown Vet Clinic
+SMP-413118-0364,ANM-61116-364,ferret,Mixed,BUN,31.0,mg/dL,2026-10-10,Downtown Vet Clinic
+,ANM-79806-902,guinea_pig,American,CBC,4766.78,cells/µL,2025-03-09,West Valley Pet Care
+SMP-DUPLICATE-0001,ANM-85465-911,hamster,Roborovski,CBC,6205.71,cells/µL,2025-05-06,Riverside Veterinary Center
+SMP-219946-0401,ANM-83920-401,hamster,Roborovski,TRIG,66.7,mg/dL,2025-05-03,Northside Animal Hospital
+SMP-912270-0436,ANM-73372-436,rabbit,Mixed,ALP,35.5,U/L,2026-04-19,West Valley Pet Care
+SMP-367729-0674,ANM-97404-674,ferret,Mixed,ALT,67.7,U/L,2025-10-21,Downtown Vet Clinic
+SMP-397949-0988,ANM-43029-988,guinea_pig,Mixed,AST,-999.0,U/L,2025-02-17,South County Animal Clinic
+SMP-154615-0392,ANM-55870-392,guinea_pig,American,RBC,4.05,million/µL,2026-07-11,Hilltop Animal Clinic
+SMP-598369-0108,ANM-82063-108,rabbit,Holland Lop,CHOL,194.1,mg/dL,2025-05-28,Central Veterinary Clinic
+SMP-937302-0781,ANM-32871-781,dog,German Shepherd,CHOL,207.6,mg/dL,2024-12-12,Riverside Veterinary Center
+SMP-846746-0812,ANM-52622-812,hamster,Dwarf,CREA,1.6,mg/dL,2026-07-11,Hilltop Animal Clinic
+SMP-662636-0726,ANM-26199-726,dog,Golden Retriever,WBC,10859.68,cells/µL,2026-11-19,Lakeside Pet Hospital
+SMP-704201-0133,ANM-71953-133,rabbit,Holland Lop,VITD,67.4,ng/mL,2026-02-01,Eastside Veterinary Group
+SMP-330283-0051,ANM-99733-051,hamster,Dwarf,HGB,14.6,g/dL,2026-10-22,Downtown Vet Clinic
+SMP-440131-0659,ANM-17355-659,ferret,Angora,BUN,32.2,mg/dL,2026-09-01,Eastside Veterinary Group
+SMP-976566-0553,ANM-85392-553,dog,Golden Retriever,LDL,188.8,mg/dL,2026-07-19,Riverside Veterinary Center
+SMP-516716-0722,ANM-83048-722,cat,Mixed,HGB,15.8,g/dL,2026-06-21,Northside Animal Hospital
+SMP-857537-0636,ANM-28894-636,rabbit,Holland Lop,WBC,8131.27,cells/µL,2026-02-03,Downtown Vet Clinic
+SMP-757924-0072,ANM-30969-072,cat,Siamese,ALT,11.7,U/L,2026-05-18,Riverside Veterinary Center
+SMP-265080-0175,ANM-17455-175,hamster,Roborovski,HCT,51.7,%,2025-09-07,Northside Animal Hospital
+SMP-882354-0869,ANM-79531-869,cat,Mixed,BUN,35.7,mg/dL,2026-05-21,Hilltop Animal Clinic
+SMP-402020-0587,ANM-67424-587,guinea_pig,American,AST,36.8,U/L,2026-05-03,Hilltop Animal Clinic
+SMP-681343-0290,ANM-26683-290,dog,Golden Retriever,CREA,1.9,mg/dL,2025-02-04,Metro Pet Hospital
+SMP-863587-0144,ANM-54473-144,ferret,Standard,BUN,12.1,mg/dL,2026-06-07,Lakeside Pet Hospital
+SMP-101773-0277,ANM-78146-277,cat,Siamese,GLU,88.7,mg/dL,2026-02-02,Northside Animal Hospital
+SMP-607868-0616,ANM-55236-616,rabbit,Holland Lop,LDL,93.5,mg/dL,2025-01-22,Riverside Veterinary Center
+SMP-713762-0562,ANM-67132-562,rabbit,Mini Rex,WBC,4433.32,cells/µL,2024-12-07,West Valley Pet Care
+SMP-896788-0943,ANM-85952-943,rabbit,Holland Lop,UNKNOWN_TEST_XYZ,264.7,units,2026-03-04,Lakeside Pet Hospital
+SMP-901909-0555,ANM-98117-555,dog,Beagle,RBC,3.7,million/µL,2026-03-08,Eastside Veterinary Group
+SMP-377312-0211,ANM-25129-211,guinea_pig,Peruvian,WBC,5277.7,cells/µL,2026-07-29,Hilltop Animal Clinic
+SMP-955662-0104,ANM-19071-104,guinea_pig,Abyssinian,PLT,443252.69,cells/µL,2025-06-03,Central Veterinary Clinic
+SMP-592738-0526,ANM-48175-526,ferret,Angora,HCT,50.7,%,2025-01-08,Riverside Veterinary Center
+SMP-539486-0749,ANM-86983-749,rabbit,Mixed,VITD,36.4,ng/mL,2025-03-18,Eastside Veterinary Group
+SMP-391704-0015,ANM-10851-015,rabbit,Mixed,WBC,6212.89,cells/µL,2026-04-29,Downtown Vet Clinic
+SMP-573417-0117,ANM-25860-117,dog,Golden Retriever,FT4,1.4,ng/dL,2025-01-23,Metro Pet Hospital
+SMP-306606-0280,ANM-57739-280,ferret,Angora,PLT,115292.35,cells/µL,2025-11-23,Eastside Veterinary Group
+SMP-497382-0161,ANM-10282-161,dog,German Shepherd,TRIG,155.5,mg/dL,2026-07-20,South County Animal Clinic
+SMP-735863-0693,ANM-75107-693,hamster,Dwarf,PLT,271351.98,cells/µL,2026-09-02,West Valley Pet Care
+SMP-820221-0279,ANM-97900-279,guinea_pig,Abyssinian,VITD,17.2,ng/mL,2024-12-22,Downtown Vet Clinic
+SMP-997004-0758,ANM-57537-758,cat,Domestic Shorthair,BUN,36.1,mg/dL,2026-02-02,Eastside Veterinary Group
+SMP-456871-0451,ANM-46655-451,ferret,Mixed,RBC,5.78,million/µL,2026-08-28,Riverside Veterinary Center
+SMP-943170-0326,ANM-77889-326,hamster,Roborovski,TSH,4.5,mIU/L,2026-06-23,West Valley Pet Care
+SMP-385470-0545,ANM-75597-545,ferret,Standard,ALP,105.4,U/L,2026-06-29,Riverside Veterinary Center
+SMP-753425-0283,ANM-51145-283,ferret,Mixed,ALP,148.1,U/L,2025-08-16,South County Animal Clinic
+SMP-810219-0293,ANM-32810-293,cat,Ragdoll,GLU,285.1,mg/dL,2025-03-18,Lakeside Pet Hospital
+SMP-204837-0197,ANM-19602-197,hamster,Roborovski,ALP,129.7,U/L,2026-03-13,Hilltop Animal Clinic
+SMP-837715-0205,ANM-49651-205,dog,Golden Retriever,WBC,14951.13,cells/µL,2026-08-05,Northside Animal Hospital
+SMP-684482-0328,ANM-42662-328,guinea_pig,American,CREA,1.0,mg/dL,2025-04-24,Metro Pet Hospital
+SMP-132663-0801,ANM-17972-801,rabbit,Netherland Dwarf,FT4,1.9,ng/dL,2026-06-12,Central Veterinary Clinic
+SMP-731977-0990,ANM-29709-990,hamster,Dwarf,ALP,1507.9,U/L,2026-04-09,Central Veterinary Clinic
+SMP-329642-0697,ANM-93442-697,ferret,Angora,CREA,1.0,mg/dL,2026-08-18,Riverside Veterinary Center
+SMP-476417-0023,ANM-55082-023,ferret,Angora,BUN,10.0,mg/dL,2025-09-12,West Valley Pet Care
+SMP-303880-0319,ANM-60328-319,rabbit,Mixed,ALP,121.6,U/L,2025-04-23,West Valley Pet Care
+SMP-419149-0743,ANM-74569-743,hamster,Dwarf,BUN,13.4,mg/dL,2025-10-25,Eastside Veterinary Group
+SMP-897549-0105,ANM-79822-105,hamster,Syrian,TBIL,0.2,mg/dL,2025-09-19,West Valley Pet Care
+SMP-864544-0047,ANM-42087-047,cat,Persian,HCT,35.4,%,2026-10-03,Downtown Vet Clinic
+SMP-300845-0478,ANM-38361-478,rabbit,Mini Rex,HDL,97.2,mg/dL,2026-01-09,South County Animal Clinic
+SMP-489518-0731,ANM-24201-731,guinea_pig,Abyssinian,HDL,26.0,mg/dL,2025-07-16,Metro Pet Hospital
+SMP-915809-0793,ANM-57453-793,hamster,Syrian,TBIL,0.5,mg/dL,2025-12-14,Eastside Veterinary Group
+SMP-910208-0608,ANM-64387-608,rabbit,Holland Lop,CREA,1.6,mg/dL,2026-04-21,Downtown Vet Clinic
+SMP-738720-0045,ANM-93227-045,dog,German Shepherd,TBIL,0.6,mg/dL,2025-10-28,South County Animal Clinic
+SMP-760356-0318,ANM-85454-318,guinea_pig,American,ALP,102.6,U/L,2025-01-05,Hilltop Animal Clinic
+SMP-809570-0004,ANM-81482-004,cat,Maine Coon,CHOL,217.9,mg/dL,2026-11-25,West Valley Pet Care
+SMP-359947-0118,ANM-39451-118,hamster,Roborovski,RBC,3.54,million/µL,2025-09-27,Hilltop Animal Clinic
+SMP-545790-0534,ANM-25043-534,dog,Labrador,WBC,10514.15,cells/µL,2025-08-18,Central Veterinary Clinic
+SMP-359295-0396,ANM-36130-396,rabbit,Mini Rex,TRIG,220.5,mg/dL,2025-07-05,South County Animal Clinic
+SMP-446859-0470,ANM-56112-470,rabbit,Mixed,CBC,9592.59,cells/µL,2026-09-06,Lakeside Pet Hospital
+SMP-986209-0854,ANM-83526-854,cat,Domestic Shorthair,ALT,64.9,U/L,2025-06-27,Lakeside Pet Hospital
+SMP-208618-0210,ANM-27601-210,ferret,Angora,HGB,14.4,g/dL,2025-02-09,Metro Pet Hospital
+SMP-946721-0135,ANM-63354-135,dog,Labrador,BUN,29.9,mg/dL,2024-12-17,West Valley Pet Care
+SMP-402099-0528,ANM-47056-528,guinea_pig,American,TBIL,1.0,mg/dL,2026-08-28,Riverside Veterinary Center
+SMP-351083-0100,ANM-17592-100,cat,Maine Coon,WBC,7673.72,cells/µL,2025-04-12,Central Veterinary Clinic
+SMP-360735-0146,ANM-35112-146,rabbit,Holland Lop,HDL,38.5,mg/dL,2024-12-08,South County Animal Clinic
+SMP-742412-0335,ANM-76162-335,hamster,Roborovski,ALP,131.5,U/L,2026-03-20,Eastside Veterinary Group
+SMP-577538-0317,ANM-64321-317,dog,German Shepherd,TRIG,61.6,mg/dL,2025-02-09,Metro Pet Hospital
+SMP-347745-0934,ANM-23474-934,hamster,Dwarf,BUN,8.1,mg/dL,not-a-date,Hilltop Animal Clinic
+SMP-723945-0997,ANM-21104-997,ferret,Mixed,UNKNOWN_TEST_XYZ,163.8,units,2025-06-16,Northside Animal Hospital
+SMP-452161-0348,ANM-51904-348,cat,Persian,CREA,1.9,mg/dL,2026-01-15,Eastside Veterinary Group
+SMP-431535-0194,ANM-19508-194,ferret,Standard,HCT,52.6,%,2025-02-08,Central Veterinary Clinic
+SMP-274389-0157,ANM-63269-157,rabbit,Mixed,PLT,342785.79,cells/µL,2026-02-09,Riverside Veterinary Center
+SMP-648141-0977,ANM-89928-977,rabbit,Mixed,UNKNOWN_TEST_XYZ,16.9,units,2025-06-05,Northside Animal Hospital
+SMP-701949-0494,ANM-47268-494,guinea_pig,American,ALP,82.6,U/L,2024-12-18,Hilltop Animal Clinic
+SMP-DUPLICATE-0001,ANM-86064-963,rabbit,Holland Lop,HCT,41.9,%,2026-10-12,Lakeside Pet Hospital
+SMP-166287-0737,ANM-93283-737,hamster,Dwarf,ALT,55.8,U/L,2025-08-21,Metro Pet Hospital
+SMP-641722-0454,ANM-35042-454,hamster,Syrian,HGB,11.8,g/dL,2024-12-23,Downtown Vet Clinic
+SMP-492077-0094,ANM-31174-094,guinea_pig,Mixed,LDL,182.5,mg/dL,2025-08-02,Hilltop Animal Clinic
+SMP-303322-0931,ANM-55793-931,guinea_pig,Abyssinian,ALP,-999.0,U/L,2025-11-10,Metro Pet Hospital
+SMP-391476-0038,ANM-69429-038,dog,Poodle,HGB,13.4,g/dL,2025-09-24,Riverside Veterinary Center
+SMP-290556-0383,ANM-16590-383,ferret,Standard,ALT,73.6,U/L,2026-09-01,Downtown Vet Clinic
+SMP-518373-0114,ANM-98039-114,hamster,Syrian,HGB,17.4,g/dL,2025-04-21,Riverside Veterinary Center
+SMP-322409-0766,ANM-94109-766,guinea_pig,American,HGB,13.4,g/dL,2025-05-11,South County Animal Clinic
+SMP-816318-0669,ANM-41566-669,ferret,Standard,CREA,1.5,mg/dL,2026-03-01,Riverside Veterinary Center
+SMP-213206-0804,ANM-74260-804,guinea_pig,Peruvian,TRIG,394.1,mg/dL,2025-07-21,Lakeside Pet Hospital
+SMP-544151-0221,ANM-46265-221,guinea_pig,American,ALT,14.3,U/L,2025-07-29,Riverside Veterinary Center
+SMP-749342-0309,ANM-53933-309,ferret,Angora,TBIL,1.4,mg/dL,2025-11-01,Metro Pet Hospital
+SMP-506235-0980,ANM-63578-980,rabbit,Netherland Dwarf,WBC,150062.6,cells/µL,2025-07-06,South County Animal Clinic
+SMP-128418-0380,ANM-21003-380,dog,Labrador,CREA,1.1,mg/dL,2025-08-05,Northside Animal Hospital
+SMP-564637-0881,ANM-96761-881,guinea_pig,Peruvian,BUN,21.5,mg/dL,2025-07-09,Riverside Veterinary Center
+SMP-326441-0775,ANM-40539-775,ferret,Mixed,CREA,1.9,mg/dL,2026-03-27,Central Veterinary Clinic
+SMP-624902-0088,ANM-33416-088,dog,Bulldog,VITD,36.1,ng/mL,2025-02-25,Downtown Vet Clinic
+SMP-714953-0836,ANM-83608-836,hamster,Syrian,VITD,72.3,ng/mL,2025-01-06,Riverside Veterinary Center
+SMP-945687-0278,ANM-80575-278,hamster,Syrian,LDL,142.5,mg/dL,2025-03-09,West Valley Pet Care
+SMP-705397-0032,ANM-35203-032,guinea_pig,Peruvian,ALT,40.7,U/L,2025-06-20,Hilltop Animal Clinic
+SMP-787926-0322,ANM-10726-322,dog,Golden Retriever,TSH,3.9,mIU/L,2024-12-11,Hilltop Animal Clinic
+SMP-DUPLICATE-0001,ANM-57696-978,hamster,Mixed,GLU,190.2,mg/dL,2024-12-02,Central Veterinary Clinic
+SMP-167136-0119,ANM-54313-119,guinea_pig,Peruvian,HGB,15.1,g/dL,2025-08-18,West Valley Pet Care
+SMP-951201-0834,ANM-27054-834,hamster,Syrian,HCT,34.4,%,2025-03-12,Downtown Vet Clinic
+SMP-515011-0191,ANM-27154-191,rabbit,Holland Lop,TBIL,0.9,mg/dL,2024-12-29,Central Veterinary Clinic
+SMP-751517-0398,ANM-29973-398,guinea_pig,Abyssinian,HCT,41.4,%,2025-03-21,Metro Pet Hospital
+SMP-437408-0620,ANM-34727-620,ferret,Mixed,ALT,30.6,U/L,2026-06-03,Central Veterinary Clinic
+SMP-896907-0584,ANM-16764-584,rabbit,Netherland Dwarf,CREA,1.8,mg/dL,2025-10-25,Metro Pet Hospital
+SMP-161324-0169,ANM-85914-169,rabbit,Holland Lop,LDL,78.1,mg/dL,2026-01-30,Downtown Vet Clinic
+SMP-559023-0547,ANM-20543-547,dog,Beagle,HCT,48.3,%,2025-12-07,Riverside Veterinary Center
+SMP-621546-0900,ANM-66446-900,ferret,Mixed,BUN,38.7,invalid_unit_xyz,2026-04-30,West Valley Pet Care
+SMP-372793-0384,ANM-59689-384,hamster,Syrian,CREA,1.9,mg/dL,2026-06-05,Riverside Veterinary Center
+SMP-345884-0347,ANM-45614-347,dog,Golden Retriever,HGB,17.6,g/dL,2025-03-11,Riverside Veterinary Center
+SMP-748564-0031,ANM-57400-031,hamster,Mixed,LDL,193.9,mg/dL,2025-05-28,Eastside Veterinary Group
+SMP-799287-0287,ANM-63528-287,rabbit,Mixed,PLT,416857.17,cells/µL,2026-07-04,Riverside Veterinary Center
+SMP-564656-0152,ANM-82132-152,ferret,Angora,CHOL,220.7,mg/dL,2026-11-05,Northside Animal Hospital
+SMP-518801-0067,ANM-57447-067,ferret,Standard,GLU,216.7,mg/dL,2025-12-04,Lakeside Pet Hospital
+SMP-251716-0779,ANM-27038-779,dog,Labrador,LDL,58.5,mg/dL,2025-05-30,Lakeside Pet Hospital
+SMP-510997-0996,ANM-26901-996,ferret,Angora,TBIL,0.7,invalid_unit_xyz,2025-04-25,Downtown Vet Clinic
+SMP-485415-0850,ANM-25058-850,cat,Maine Coon,RBC,6.28,million/µL,2025-09-12,Northside Animal Hospital
+SMP-262998-0213,ANM-45697-213,rabbit,Mini Rex,WBC,14865.85,cells/µL,2025-05-02,Eastside Veterinary Group
+SMP-263032-0019,ANM-38221-019,cat,Siamese,ALP,91.1,U/L,2026-08-30,Central Veterinary Clinic
+SMP-727086-0548,ANM-15224-548,cat,Siamese,AST,23.8,U/L,2026-09-06,Eastside Veterinary Group
+SMP-999398-0568,ANM-31079-568,ferret,Mixed,FT4,0.8,ng/dL,2025-06-28,Central Veterinary Clinic
+SMP-887443-0323,ANM-23970-323,hamster,Roborovski,GLU,223.5,mg/dL,2025-07-17,Eastside Veterinary Group
+SMP-973294-0694,ANM-47512-694,guinea_pig,Mixed,VITD,35.3,ng/mL,2025-07-31,Riverside Veterinary Center
+SMP-789606-0578,ANM-81118-578,hamster,Roborovski,CREA,1.5,mg/dL,2024-12-21,Central Veterinary Clinic
+SMP-339592-0822,ANM-64239-822,cat,Domestic Shorthair,PLT,280089.45,cells/µL,2026-02-17,Eastside Veterinary Group
+SMP-942956-0533,ANM-35928-533,hamster,Dwarf,TSH,3.0,mIU/L,2025-07-23,Metro Pet Hospital
+SMP-694731-0057,ANM-51245-057,ferret,Angora,TSH,3.2,mIU/L,2025-01-31,Lakeside Pet Hospital
+SMP-745558-0753,ANM-63492-753,ferret,Standard,ALP,147.8,U/L,2025-02-04,West Valley Pet Care
+SMP-363615-0473,ANM-40217-473,rabbit,Mixed,CHOL,160.0,mg/dL,2026-09-14,Metro Pet Hospital
+SMP-985506-0920,ANM-23875-920,dog,Golden Retriever,HCT,-999.0,%,2026-09-19,Lakeside Pet Hospital
+SMP-553014-0549,ANM-52247-549,hamster,Roborovski,TSH,4.0,mIU/L,2024-12-24,Central Veterinary Clinic
+SMP-836996-0471,ANM-69473-471,hamster,Dwarf,CREA,1.5,mg/dL,2026-06-11,West Valley Pet Care
+SMP-781403-0642,ANM-20527-642,cat,Mixed,WBC,11009.62,cells/µL,2026-09-05,Metro Pet Hospital
+SMP-324130-0159,ANM-62565-159,guinea_pig,American,HGB,15.3,g/dL,2025-05-25,Hilltop Animal Clinic
+SMP-207570-0493,ANM-11607-493,rabbit,Mixed,ALT,64.9,U/L,2025-06-16,Hilltop Animal Clinic
+SMP-544154-0139,ANM-63883-139,ferret,Mixed,FT4,0.8,ng/dL,2026-07-02,Downtown Vet Clinic
+SMP-912085-0981,ANM-54350-981,hamster,Roborovski,CBC,6834.91,cells/µL,not-a-date,Riverside Veterinary Center
+SMP-865054-0825,ANM-22463-825,hamster,Dwarf,GLU,211.8,mg/dL,2025-10-07,Central Veterinary Clinic
+SMP-478411-0485,ANM-33519-485,guinea_pig,Mixed,FT4,1.4,ng/dL,2025-11-28,Lakeside Pet Hospital
+SMP-680238-0490,ANM-48290-490,guinea_pig,Peruvian,CREA,1.1,mg/dL,2025-01-05,Downtown Vet Clinic
+SMP-797660-0840,ANM-65435-840,guinea_pig,Abyssinian,BUN,46.0,mg/dL,2026-09-07,South County Animal Clinic
+SMP-848206-0346,ANM-47450-346,guinea_pig,American,CREA,0.9,mg/dL,2026-03-23,West Valley Pet Care
+SMP-879779-0338,ANM-72216-338,ferret,Mixed,PLT,352221.47,cells/µL,2025-03-22,Metro Pet Hospital
+SMP-228093-0764,ANM-69600-764,hamster,Dwarf,ALP,123.1,U/L,2026-05-17,South County Animal Clinic
+SMP-171262-0179,ANM-98501-179,dog,Beagle,TSH,0.6,mIU/L,2025-02-23,South County Animal Clinic
+SMP-678856-0029,ANM-48427-029,ferret,Angora,RBC,5.95,million/µL,2025-06-04,West Valley Pet Care
+SMP-566297-0757,ANM-40947-757,ferret,Standard,WBC,5398.83,cells/µL,2026-06-20,South County Animal Clinic
+SMP-752878-0582,ANM-75338-582,guinea_pig,American,ALP,99.7,U/L,2025-07-02,West Valley Pet Care
+SMP-275939-0405,ANM-89415-405,hamster,Mixed,HCT,41.4,%,2026-10-03,Lakeside Pet Hospital
+SMP-666390-0349,ANM-20561-349,guinea_pig,Mixed,PLT,274565.9,cells/µL,2026-01-20,Hilltop Animal Clinic
+SMP-535037-0751,ANM-95841-751,guinea_pig,Peruvian,HCT,51.1,%,2025-05-20,Metro Pet Hospital
+SMP-758765-0702,ANM-22735-702,hamster,Dwarf,CBC,5093.75,cells/µL,2024-12-03,Central Veterinary Clinic
+SMP-910389-0940,ANM-92306-940,ferret,Angora,FT4,1.6,ng/dL,,Downtown Vet Clinic
+SMP-325583-0870,ANM-59308-870,cat,Mixed,GLU,110.5,mg/dL,2026-03-05,Eastside Veterinary Group
+SMP-762055-0951,ANM-49691-951,guinea_pig,American,TRIG,371.4,mg/dL,not-a-date,Downtown Vet Clinic
+SMP-766158-0946,ANM-91857-946,hamster,Mixed,UNKNOWN_TEST_XYZ,361137.93,units,2025-02-16,Downtown Vet Clinic
+SMP-755900-0518,ANM-37659-518,cat,Maine Coon,TSH,0.8,mIU/L,2025-01-31,Eastside Veterinary Group
+SMP-397571-0307,ANM-77561-307,dog,Mixed,BUN,34.1,mg/dL,2026-02-12,Metro Pet Hospital
+SMP-945362-0906,ANM-56421-906,cat,Mixed,UNKNOWN_TEST_XYZ,283.5,units,2025-04-05,Downtown Vet Clinic
+SMP-994217-0818,ANM-95814-818,hamster,Dwarf,BUN,21.9,mg/dL,2025-11-09,Metro Pet Hospital
+SMP-392136-0260,ANM-19099-260,ferret,Angora,AST,17.5,U/L,2026-09-23,Hilltop Animal Clinic
+SMP-442027-0288,ANM-62743-288,cat,Maine Coon,RBC,6.15,million/µL,2026-11-04,Riverside Veterinary Center
+SMP-811332-0987,ANM-60667-987,ferret,Standard,UNKNOWN_TEST_XYZ,1.2,units,2026-07-05,Central Veterinary Clinic
+SMP-DUPLICATE-0001,ANM-69233-956,ferret,Angora,RBC,5.88,million/µL,2026-06-07,Hilltop Animal Clinic
+SMP-838083-0655,ANM-23173-655,hamster,Mixed,HCT,31.0,%,2025-12-27,Eastside Veterinary Group
+SMP-308496-0011,ANM-95181-011,guinea_pig,Peruvian,BUN,12.3,mg/dL,2025-12-03,Eastside Veterinary Group
+SMP-994343-0217,ANM-44600-217,rabbit,Mini Rex,CBC,13010.5,cells/µL,2026-11-15,West Valley Pet Care
+SMP-338536-0652,ANM-21846-652,hamster,Syrian,FT4,1.9,ng/dL,2025-05-04,Northside Animal Hospital
+SMP-138479-0573,ANM-69614-573,cat,Ragdoll,PLT,443494.85,cells/µL,2025-10-17,Northside Animal Hospital
+SMP-316881-0358,ANM-65069-358,guinea_pig,American,LDL,37.7,mg/dL,2026-07-14,Metro Pet Hospital
+SMP-980660-0341,ANM-93579-341,guinea_pig,Peruvian,CBC,13912.42,cells/µL,2026-01-26,Hilltop Animal Clinic
+SMP-279451-0046,ANM-80010-046,rabbit,Mixed,TRIG,357.4,mg/dL,2025-05-11,Hilltop Animal Clinic
+SMP-847006-0805,ANM-68138-805,cat,Mixed,HGB,14.9,g/dL,2026-02-17,West Valley Pet Care
+SMP-630538-0424,ANM-94874-424,guinea_pig,Abyssinian,CHOL,160.0,mg/dL,2026-05-27,Lakeside Pet Hospital
+SMP-138817-0630,ANM-26547-630,rabbit,Netherland Dwarf,CBC,19178.26,cells/µL,2026-09-17,Metro Pet Hospital
+SMP-386544-0861,ANM-50499-861,hamster,Syrian,HGB,14.0,g/dL,2025-12-18,Northside Animal Hospital
+SMP-823811-0755,ANM-58566-755,hamster,Mixed,HDL,73.9,mg/dL,2025-06-03,South County Animal Clinic
+SMP-403507-0898,ANM-53007-898,guinea_pig,Peruvian,BUN,38.7,mg/dL,2025-06-16,Hilltop Animal Clinic
+SMP-455007-0640,ANM-91691-640,rabbit,Mixed,PLT,229290.58,cells/µL,2025-09-01,Central Veterinary Clinic
+SMP-878967-0476,ANM-80236-476,hamster,Mixed,AST,50.2,U/L,2025-12-29,Hilltop Animal Clinic
+SMP-733052-0024,ANM-44671-024,dog,Poodle,TRIG,441.7,mg/dL,2026-03-07,Lakeside Pet Hospital
+SMP-680828-0121,ANM-40161-121,hamster,Mixed,VITD,39.9,ng/mL,2025-04-04,South County Animal Clinic
+SMP-126225-0001,ANM-46048-001,ferret,Mixed,HGB,17.1,g/dL,2026-09-03,Downtown Vet Clinic
+SMP-663750-0198,ANM-37938-198,ferret,Angora,ALT,66.3,U/L,2025-08-09,Northside Animal Hospital
+SMP-418635-0297,ANM-47606-297,ferret,Mixed,CBC,12775.81,cells/µL,2026-07-07,South County Animal Clinic
+SMP-114594-0725,ANM-44663-725,guinea_pig,Mixed,HCT,32.8,%,2025-10-06,Hilltop Animal Clinic
+SMP-815198-0238,ANM-42706-238,cat,Mixed,RBC,5.4,million/µL,2026-10-31,Northside Animal Hospital
+SMP-145767-0624,ANM-51704-624,ferret,Mixed,RBC,5.42,million/µL,2025-12-23,Hilltop Animal Clinic
+SMP-359778-0975,ANM-67377-975,ferret,Mixed,RBC,103.9,million/µL,2025-08-12,Central Veterinary Clinic
+SMP-256445-0504,ANM-83772-504,dog,Golden Retriever,FT4,1.2,ng/dL,2025-08-20,Downtown Vet Clinic
+SMP-DUPLICATE-0001,ANM-93904-913,dog,Bulldog,BUN,33.1,mg/dL,2025-06-20,Downtown Vet Clinic
+SMP-853629-0647,ANM-73956-647,cat,Siamese,PLT,144165.1,cells/µL,2025-09-24,Northside Animal Hospital
+SMP-242254-0746,ANM-60940-746,cat,Maine Coon,LDL,30.7,mg/dL,2026-10-13,Lakeside Pet Hospital
+SMP-718439-0532,ANM-96662-532,guinea_pig,Peruvian,GLU,130.7,mg/dL,2026-02-14,Metro Pet Hospital
+SMP-735770-0508,ANM-88135-508,hamster,Dwarf,CHOL,215.0,mg/dL,2025-09-24,West Valley Pet Care
+SMP-221552-0576,ANM-62976-576,guinea_pig,Peruvian,CREA,1.4,mg/dL,2025-07-14,Eastside Veterinary Group
+SMP-259493-0629,ANM-74923-629,guinea_pig,American,PLT,379718.1,cells/µL,2026-10-28,South County Animal Clinic
+SMP-858490-0132,ANM-84847-132,cat,Mixed,GLU,171.0,mg/dL,2025-04-07,Lakeside Pet Hospital
+SMP-498858-0362,ANM-72518-362,rabbit,Netherland Dwarf,CBC,14454.71,cells/µL,2025-10-01,Downtown Vet Clinic
+SMP-261859-0638,ANM-19807-638,guinea_pig,American,RBC,4.43,million/µL,2025-10-20,Hilltop Animal Clinic
+SMP-832168-0588,ANM-73532-588,guinea_pig,Peruvian,ALT,69.7,U/L,2026-08-31,West Valley Pet Care
+SMP-174878-0538,ANM-17816-538,guinea_pig,Peruvian,WBC,11711.86,cells/µL,2026-04-06,Riverside Veterinary Center
+SMP-447235-0265,ANM-13617-265,hamster,Dwarf,TRIG,181.1,mg/dL,2025-08-01,Lakeside Pet Hospital
+SMP-916232-0324,ANM-65724-324,cat,Domestic Shorthair,HGB,13.6,g/dL,2024-12-01,Hilltop Animal Clinic
+SMP-344907-0623,ANM-63841-623,ferret,Standard,AST,21.9,U/L,2026-01-08,West Valley Pet Care
+SMP-734836-0816,ANM-66387-816,rabbit,Mixed,LDL,109.8,mg/dL,2025-08-23,Central Veterinary Clinic
+SMP-745414-0294,ANM-84593-294,dog,Mixed,CHOL,157.6,mg/dL,2026-01-27,Northside Animal Hospital
+SMP-DUPLICATE-0001,ANM-33218-939,dog,German Shepherd,PLT,137469.31,cells/µL,2026-05-19,Northside Animal Hospital
+SMP-495533-0619,ANM-69682-619,rabbit,Mini Rex,VITD,54.9,ng/mL,2026-06-05,Riverside Veterinary Center
+SMP-926918-0705,ANM-67779-705,guinea_pig,Mixed,HGB,13.0,g/dL,2025-05-20,South County Animal Clinic
+SMP-222343-0741,ANM-28320-741,ferret,Angora,ALP,95.7,U/L,2025-11-14,Northside Animal Hospital
+SMP-592198-0495,ANM-72746-495,dog,Golden Retriever,AST,12.2,U/L,2024-12-04,Northside Animal Hospital
+SMP-262246-0846,ANM-96079-846,rabbit,Mixed,PLT,188822.18,cells/µL,2026-01-21,Downtown Vet Clinic
+SMP-402630-0541,ANM-67560-541,ferret,Angora,CBC,16890.85,cells/µL,2025-09-25,West Valley Pet Care
+SMP-993744-0644,ANM-98389-644,hamster,Mixed,CHOL,214.5,mg/dL,2026-04-04,Hilltop Animal Clinic
+SMP-624563-0904,ANM-83233-904,cat,Ragdoll,HCT,51.0,invalid_unit_xyz,2026-11-02,Central Veterinary Clinic
+SMP-313446-0585,ANM-45003-585,guinea_pig,Peruvian,AST,21.7,U/L,2026-05-08,West Valley Pet Care
+SMP-208633-0844,ANM-85748-844,rabbit,Mixed,BUN,30.4,mg/dL,2025-03-15,South County Animal Clinic
+SMP-623481-0059,ANM-61856-059,rabbit,Holland Lop,HCT,52.2,%,2025-05-14,West Valley Pet Care
+SMP-431495-0948,ANM-29786-948,ferret,Standard,UNKNOWN_TEST_XYZ,36.7,units,2025-03-27,Hilltop Animal Clinic
+SMP-546980-0803,ANM-99928-803,rabbit,Mini Rex,BUN,35.6,mg/dL,2025-12-27,Hilltop Animal Clinic
+SMP-572407-0970,ANM-23566-970,cat,Mixed,ALP,132.3,invalid_unit_xyz,2026-08-08,Central Veterinary Clinic
+SMP-395442-0214,ANM-89276-214,hamster,Dwarf,RBC,5.26,million/µL,2026-04-07,Metro Pet Hospital
+SMP-378535-0537,ANM-28643-537,rabbit,Holland Lop,ALP,74.6,U/L,2025-02-05,West Valley Pet Care
+SMP-DUPLICATE-0001,ANM-34672-966,hamster,Dwarf,TSH,1.4,mIU/L,2026-03-04,Riverside Veterinary Center
+SMP-273982-0539,ANM-50319-539,ferret,Standard,RBC,3.5,million/µL,2025-07-31,Northside Animal Hospital
+SMP-567574-0337,ANM-30861-337,hamster,Dwarf,RBC,5.28,million/µL,2025-04-16,West Valley Pet Care
+SMP-552248-0281,ANM-19171-281,hamster,Roborovski,TRIG,383.6,mg/dL,2025-08-29,Eastside Veterinary Group
+SMP-238579-0711,ANM-80701-711,ferret,Angora,ALP,65.4,U/L,2026-10-22,Lakeside Pet Hospital
+SMP-842225-0124,ANM-92719-124,guinea_pig,Abyssinian,PLT,224188.74,cells/µL,2026-03-12,Metro Pet Hospital
+SMP-201639-0137,ANM-96374-137,guinea_pig,Peruvian,HDL,34.7,mg/dL,2026-10-10,South County Animal Clinic
+SMP-725780-0482,ANM-47093-482,rabbit,Holland Lop,TRIG,414.9,mg/dL,2025-10-09,Hilltop Animal Clinic
+SMP-923927-0299,ANM-86019-299,ferret,Mixed,PLT,129964.88,cells/µL,2025-11-27,Northside Animal Hospital
+SMP-549245-0066,ANM-86484-066,cat,Domestic Shorthair,CHOL,161.7,mg/dL,2026-10-22,Metro Pet Hospital
+SMP-169113-0985,ANM-53213-985,cat,Persian,UNKNOWN_TEST_XYZ,222.1,units,2025-06-13,West Valley Pet Care
+SMP-587455-0437,ANM-67091-437,rabbit,Mixed,CBC,8018.27,cells/µL,2026-05-15,Metro Pet Hospital
+SMP-444519-0776,ANM-29340-776,guinea_pig,American,AST,29.3,U/L,2025-05-27,South County Animal Clinic
+SMP-634277-0069,ANM-74686-069,guinea_pig,American,PLT,162776.23,cells/µL,2025-12-26,Riverside Veterinary Center
+SMP-391773-0388,ANM-65255-388,cat,Ragdoll,HDL,57.4,mg/dL,2026-05-18,Northside Animal Hospital
+SMP-660069-0377,ANM-13534-377,ferret,Angora,TRIG,381.2,mg/dL,2026-04-26,Eastside Veterinary Group
+SMP-578634-0330,ANM-27477-330,guinea_pig,Mixed,ALT,46.8,U/L,2025-10-08,Downtown Vet Clinic
+SMP-790855-0306,ANM-21114-306,rabbit,Mixed,AST,59.5,U/L,2025-05-24,Hilltop Animal Clinic
+SMP-717476-0922,ANM-62487-922,guinea_pig,Mixed,CREA,-999.0,mg/dL,2026-10-28,Eastside Veterinary Group
+SMP-665579-0095,ANM-79514-095,cat,Mixed,BUN,17.5,mg/dL,2025-06-16,Hilltop Animal Clinic
+SMP-183667-0036,ANM-40512-036,rabbit,Mixed,CREA,0.8,mg/dL,2026-07-19,Downtown Vet Clinic
+SMP-331251-0368,ANM-73993-368,guinea_pig,Mixed,GLU,268.2,mg/dL,2026-09-29,West Valley Pet Care
+SMP-844261-0592,ANM-30758-592,guinea_pig,Abyssinian,TBIL,0.2,mg/dL,2026-08-19,West Valley Pet Care
+SMP-770556-0767,ANM-88269-767,cat,Ragdoll,HCT,51.2,%,2026-11-26,Metro Pet Hospital
+SMP-709805-0466,ANM-58368-466,dog,Labrador,HGB,17.5,g/dL,2025-09-02,Metro Pet Hospital
+SMP-225710-0181,ANM-84668-181,cat,Mixed,TRIG,170.7,mg/dL,2026-11-02,Central Veterinary Clinic
+SMP-364659-0575,ANM-52372-575,rabbit,Mini Rex,CBC,7957.12,cells/µL,2026-01-24,Downtown Vet Clinic
+SMP-177060-0806,ANM-20589-806,cat,Persian,TSH,3.7,mIU/L,2025-02-28,Northside Animal Hospital
+SMP-675898-0586,ANM-27172-586,dog,German Shepherd,FT4,0.8,ng/dL,2025-08-28,Hilltop Animal Clinic
+SMP-456385-0609,ANM-76550-609,rabbit,Mini Rex,TBIL,0.3,mg/dL,2025-04-04,Metro Pet Hospital
+SMP-945664-0716,ANM-48684-716,dog,Labrador,TRIG,412.2,mg/dL,2026-10-22,South County Animal Clinic
+SMP-591699-0950,ANM-67961-950,cat,Maine Coon,UNKNOWN_TEST_XYZ,3.9,units,2026-03-16,Metro Pet Hospital
+SMP-401603-0676,ANM-98815-676,hamster,Roborovski,VITD,27.4,ng/mL,2026-08-13,Hilltop Animal Clinic
+SMP-880879-0625,ANM-71993-625,rabbit,Mini Rex,CBC,7242.19,cells/µL,2026-09-23,Metro Pet Hospital
+SMP-301158-0291,ANM-65108-291,cat,Domestic Shorthair,HCT,37.2,%,2025-08-05,West Valley Pet Care
+SMP-410244-0688,ANM-48696-688,cat,Ragdoll,HDL,29.6,mg/dL,2025-01-03,Riverside Veterinary Center
+SMP-830429-0165,ANM-82845-165,ferret,Standard,HGB,14.0,g/dL,2026-02-06,Lakeside Pet Hospital
+SMP-358175-0182,ANM-85880-182,dog,Golden Retriever,AST,27.9,U/L,2025-09-16,West Valley Pet Care
+SMP-990844-0426,ANM-65057-426,dog,Beagle,TRIG,224.0,mg/dL,2025-10-01,Lakeside Pet Hospital
+SMP-543692-0111,ANM-37760-111,cat,Maine Coon,CREA,1.5,mg/dL,2025-05-03,Eastside Veterinary Group
+SMP-130359-0860,ANM-33647-860,hamster,Syrian,TBIL,0.5,mg/dL,2025-10-11,Lakeside Pet Hospital
+SMP-632342-0089,ANM-23947-089,ferret,Mixed,GLU,146.0,mg/dL,2025-10-18,Eastside Veterinary Group
+SMP-571932-0339,ANM-43972-339,dog,Mixed,FT4,1.8,ng/dL,2026-09-09,Central Veterinary Clinic
+SMP-932291-0305,ANM-32241-305,dog,Golden Retriever,TRIG,124.7,mg/dL,2026-05-11,Central Veterinary Clinic
+SMP-448588-0617,ANM-82340-617,dog,Golden Retriever,FT4,1.1,ng/dL,2026-07-15,West Valley Pet Care
+SMP-938141-0591,ANM-41365-591,dog,Poodle,LDL,80.8,mg/dL,2026-06-06,Central Veterinary Clinic
+SMP-308894-0683,ANM-60422-683,rabbit,Holland Lop,PLT,264773.31,cells/µL,2026-03-12,Lakeside Pet Hospital
+SMP-838797-0033,ANM-19116-033,cat,Siamese,HGB,10.5,g/dL,2026-11-10,Downtown Vet Clinic
+SMP-550137-0912,ANM-85156-912,cat,Mixed,CREA,1.6,mg/dL,not-a-date,Riverside Veterinary Center
+SMP-205907-0037,ANM-59823-037,guinea_pig,Abyssinian,FT4,1.7,ng/dL,2025-10-11,Eastside Veterinary Group
+SMP-535970-0357,ANM-18161-357,rabbit,Netherland Dwarf,ALP,120.6,U/L,2026-05-12,Downtown Vet Clinic
+SMP-501126-0668,ANM-91226-668,dog,Bulldog,ALT,13.5,U/L,2025-04-25,Eastside Veterinary Group
+SMP-169403-0056,ANM-37653-056,dog,German Shepherd,ALP,74.3,U/L,2026-06-23,Hilltop Animal Clinic
+SMP-361941-0151,ANM-19880-151,rabbit,Mixed,TBIL,0.7,mg/dL,2025-03-29,Central Veterinary Clinic
+SMP-802258-0189,ANM-51180-189,guinea_pig,Mixed,GLU,76.7,mg/dL,2025-11-06,Downtown Vet Clinic
+SMP-771088-0050,ANM-83000-050,dog,Beagle,PLT,123786.3,cells/µL,2026-04-05,Riverside Veterinary Center
+SMP-212235-0212,ANM-82512-212,ferret,Standard,RBC,5.43,million/µL,2025-03-30,Central Veterinary Clinic
+SMP-632060-0845,ANM-37884-845,cat,Maine Coon,TBIL,0.9,mg/dL,2025-05-10,Hilltop Animal Clinic
+SMP-530764-0839,ANM-56346-839,ferret,Mixed,FT4,1.4,ng/dL,2025-09-22,West Valley Pet Care
+SMP-827369-0570,ANM-74942-570,cat,Domestic Shorthair,HCT,43.8,%,2025-01-29,Riverside Veterinary Center
+SMP-993140-0643,ANM-53065-643,guinea_pig,Abyssinian,TSH,2.9,mIU/L,2025-10-31,Lakeside Pet Hospital
+SMP-204555-0634,ANM-78937-634,guinea_pig,Peruvian,GLU,215.1,mg/dL,2026-01-31,Eastside Veterinary Group
+SMP-795612-0284,ANM-26334-284,hamster,Mixed,TBIL,1.5,mg/dL,2026-05-11,Downtown Vet Clinic
+SMP-783157-0560,ANM-67963-560,ferret,Angora,ALT,61.1,U/L,2026-04-01,Central Veterinary Clinic
+SMP-379766-0250,ANM-30866-250,guinea_pig,American,CBC,17655.87,cells/µL,2025-04-21,Riverside Veterinary Center
+SMP-542417-0006,ANM-14165-006,guinea_pig,American,RBC,4.58,million/µL,2025-12-14,Downtown Vet Clinic
+SMP-613425-0614,ANM-29476-614,cat,Siamese,VITD,30.6,ng/mL,2026-06-03,Metro Pet Hospital
+SMP-568238-0615,ANM-80592-615,dog,German Shepherd,WBC,10039.31,cells/µL,2026-07-09,Northside Animal Hospital
+SMP-814825-0081,ANM-80381-081,cat,Siamese,TSH,2.3,mIU/L,2025-11-08,West Valley Pet Care
+SMP-725113-0452,ANM-46211-452,guinea_pig,Mixed,TBIL,0.2,mg/dL,2026-11-22,West Valley Pet Care
+SMP-934904-0419,ANM-84177-419,rabbit,Mini Rex,LDL,168.7,mg/dL,2025-04-21,Metro Pet Hospital
+SMP-744883-0961,ANM-87867-961,rabbit,Mini Rex,UNKNOWN_TEST_XYZ,33.8,units,2025-01-11,Riverside Veterinary Center
+SMP-842411-0487,ANM-80010-487,ferret,Mixed,PLT,115503.84,cells/µL,2025-02-09,Riverside Veterinary Center
+SMP-139434-0957,ANM-17456-957,dog,Beagle,FT4,-999.0,ng/dL,2026-10-24,Downtown Vet Clinic
+SMP-595158-0602,ANM-41946-602,rabbit,Mixed,RBC,3.91,million/µL,2026-05-11,Lakeside Pet Hospital
+SMP-146228-0222,ANM-10464-222,ferret,Standard,CHOL,198.1,mg/dL,2025-09-03,Northside Animal Hospital
+SMP-348237-0243,ANM-31299-243,guinea_pig,Peruvian,TRIG,131.3,mg/dL,2025-06-25,Northside Animal Hospital
+SMP-418594-0505,ANM-21164-505,ferret,Mixed,PLT,380214.68,cells/µL,2025-03-12,Downtown Vet Clinic
+SMP-699573-0622,ANM-60196-622,ferret,Mixed,CREA,0.7,mg/dL,2025-07-11,West Valley Pet Care
+SMP-191161-0005,ANM-87397-005,rabbit,Netherland Dwarf,CHOL,131.1,mg/dL,2025-12-22,Northside Animal Hospital
+SMP-427730-0826,ANM-65936-826,dog,German Shepherd,CREA,1.4,mg/dL,2026-06-20,West Valley Pet Care
+SMP-961322-0556,ANM-45325-556,dog,Mixed,WBC,7775.7,cells/µL,2026-02-11,Lakeside Pet Hospital
+SMP-336650-0510,ANM-78494-510,cat,Maine Coon,TSH,1.7,mIU/L,2026-05-24,Metro Pet Hospital
+SMP-914571-0875,ANM-84395-875,cat,Ragdoll,HDL,42.4,mg/dL,2026-04-18,Downtown Vet Clinic
+SMP-929151-0509,ANM-91057-509,ferret,Mixed,HDL,75.5,mg/dL,2025-02-09,West Valley Pet Care
+SMP-546173-0469,ANM-82140-469,dog,Beagle,TSH,3.1,mIU/L,2026-01-03,Riverside Veterinary Center
+SMP-835392-0012,ANM-81426-012,ferret,Mixed,BUN,34.2,mg/dL,2025-03-18,West Valley Pet Care
+SMP-517821-0259,ANM-53025-259,hamster,Mixed,TRIG,350.1,mg/dL,2025-05-02,Downtown Vet Clinic
+SMP-127032-0783,ANM-27275-783,dog,Labrador,WBC,3651.22,cells/µL,2026-03-19,Lakeside Pet Hospital
+SMP-529893-0637,ANM-95823-637,cat,Domestic Shorthair,HDL,22.1,mg/dL,2026-06-10,South County Animal Clinic
+SMP-246316-0003,ANM-23434-003,dog,Beagle,VITD,19.9,ng/mL,2025-02-04,Lakeside Pet Hospital
+SMP-654634-0207,ANM-11025-207,hamster,Dwarf,CHOL,277.1,mg/dL,2025-01-30,Northside Animal Hospital
+SMP-354801-0134,ANM-71993-134,cat,Persian,ALP,31.7,U/L,2025-06-03,West Valley Pet Care
+SMP-122056-0120,ANM-87110-120,cat,Mixed,CHOL,204.3,mg/dL,2025-02-03,South County Animal Clinic
+SMP-539589-0185,ANM-96163-185,hamster,Dwarf,HDL,38.6,mg/dL,2025-02-16,South County Animal Clinic
+SMP-826353-0641,ANM-62098-641,guinea_pig,Mixed,BUN,16.9,mg/dL,2026-03-01,Downtown Vet Clinic
+SMP-415568-0295,ANM-63225-295,cat,Maine Coon,WBC,10667.42,cells/µL,2025-03-04,Hilltop Animal Clinic
+SMP-855053-0456,ANM-63271-456,hamster,Syrian,TSH,1.1,mIU/L,2026-01-13,Central Veterinary Clinic
+SMP-582087-0910,ANM-20205-910,guinea_pig,Peruvian,HDL,20.7,,2025-09-17,South County Animal Clinic
+SMP-575679-0747,ANM-58629-747,hamster,Mixed,CHOL,284.9,mg/dL,2026-06-03,Downtown Vet Clinic
+SMP-991014-0316,ANM-19545-316,hamster,Dwarf,ALP,144.3,U/L,2026-07-08,Downtown Vet Clinic
+SMP-598216-0315,ANM-90120-315,rabbit,Holland Lop,CHOL,115.0,mg/dL,2025-02-17,Riverside Veterinary Center
+SMP-479781-0429,ANM-93307-429,guinea_pig,American,BUN,44.3,mg/dL,2026-05-23,Downtown Vet Clinic
+SMP-440035-0052,ANM-17331-052,guinea_pig,Peruvian,RBC,6.3,million/µL,2026-05-06,Metro Pet Hospital
+SMP-486649-0958,ANM-47627-958,dog,Mixed,RBC,4.5,million/µL,not-a-date,Riverside Veterinary Center
+SMP-116547-0787,ANM-32838-787,dog,Poodle,FT4,1.8,ng/dL,2025-11-30,Lakeside Pet Hospital
+SMP-631699-0962,ANM-60394-962,hamster,Syrian,VITD,21.7,ng/mL,not-a-date,Riverside Veterinary Center
+SMP-570405-0148,ANM-28373-148,guinea_pig,American,GLU,186.1,mg/dL,2025-02-06,West Valley Pet Care
+SMP-811444-0889,ANM-87743-889,cat,Persian,WBC,8718.47,cells/µL,2025-02-25,Northside Animal Hospital
+SMP-794022-0166,ANM-73788-166,guinea_pig,Mixed,BUN,49.1,mg/dL,2026-03-27,Hilltop Animal Clinic
+SMP-202664-0153,ANM-16630-153,ferret,Mixed,CREA,1.4,mg/dL,2026-11-10,South County Animal Clinic
+SMP-736565-0883,ANM-67939-883,cat,Ragdoll,TRIG,91.6,mg/dL,2025-04-21,Eastside Veterinary Group
+SMP-109853-0675,ANM-70981-675,dog,Beagle,HGB,18.0,g/dL,2025-11-13,Lakeside Pet Hospital
+SMP-147623-0892,ANM-38903-892,cat,Ragdoll,VITD,48.2,ng/mL,2025-02-05,Lakeside Pet Hospital
+SMP-584417-0579,ANM-64165-579,dog,Mixed,AST,42.9,U/L,2026-01-21,Northside Animal Hospital
+SMP-608136-0343,ANM-92149-343,guinea_pig,Mixed,PLT,269487.9,cells/µL,2026-05-07,Metro Pet Hospital
+SMP-627276-0174,ANM-79615-174,ferret,Mixed,TBIL,1.5,mg/dL,2025-07-12,Central Veterinary Clinic
+SMP-717457-0786,ANM-52437-786,hamster,Syrian,HGB,15.1,g/dL,2025-03-08,Northside Animal Hospital
+SMP-779514-0044,ANM-19358-044,cat,Siamese,RBC,4.72,million/µL,2025-07-27,Eastside Veterinary Group
+SMP-364525-0389,ANM-20735-389,cat,Mixed,AST,32.9,U/L,2026-03-13,West Valley Pet Care
+SMP-765620-0563,ANM-74451-563,cat,Maine Coon,CBC,19201.28,cells/µL,2025-06-14,Lakeside Pet Hospital
+SMP-453894-0387,ANM-59692-387,rabbit,Mixed,AST,59.5,U/L,2025-05-24,Lakeside Pet Hospital
+SMP-922157-0163,ANM-69638-163,ferret,Standard,CREA,1.0,mg/dL,2026-11-17,Lakeside Pet Hospital
+SMP-839485-0626,ANM-59968-626,dog,Poodle,BUN,5.1,mg/dL,2025-11-01,Hilltop Animal Clinic
+SMP-264136-0523,ANM-10350-523,cat,Persian,TSH,4.9,mIU/L,2026-02-05,South County Animal Clinic
+SMP-754644-0810,ANM-92978-810,cat,Ragdoll,TBIL,1.1,mg/dL,2026-02-07,West Valley Pet Care
+SMP-221761-0744,ANM-22739-744,cat,Mixed,TRIG,188.8,mg/dL,2025-10-03,Central Veterinary Clinic
+SMP-335113-0393,ANM-95215-393,cat,Domestic Shorthair,AST,23.0,U/L,2026-04-04,Hilltop Animal Clinic
+SMP-929090-0724,ANM-61717-724,hamster,Mixed,PLT,372707.5,cells/µL,2025-03-15,Central Veterinary Clinic
+SMP-779094-0536,ANM-29528-536,ferret,Angora,HCT,34.0,%,2026-02-24,Northside Animal Hospital
+SMP-103402-0087,ANM-44522-087,cat,Siamese,CREA,0.5,mg/dL,2026-03-26,Hilltop Animal Clinic
+SMP-130434-0371,ANM-60968-371,hamster,Roborovski,AST,43.8,U/L,2025-01-03,South County Animal Clinic
+SMP-747453-0649,ANM-18968-649,ferret,Standard,AST,14.4,U/L,2025-05-11,Riverside Veterinary Center
+SMP-777278-0460,ANM-74332-460,ferret,Angora,LDL,39.1,mg/dL,2025-09-10,Eastside Veterinary Group
+SMP-483542-0723,ANM-21836-723,hamster,Mixed,CHOL,260.5,mg/dL,2025-01-06,Hilltop Animal Clinic
+SMP-559381-0116,ANM-77839-116,ferret,Angora,HGB,16.8,g/dL,2025-03-27,Northside Animal Hospital
+SMP-308573-0093,ANM-30032-093,hamster,Roborovski,TSH,4.8,mIU/L,2025-09-04,Downtown Vet Clinic
+SMP-170674-0126,ANM-14117-126,cat,Mixed,RBC,4.72,million/µL,2025-05-12,Eastside Veterinary Group
+SMP-878325-0750,ANM-30253-750,guinea_pig,Peruvian,BUN,48.7,mg/dL,2025-08-25,West Valley Pet Care
+SMP-443939-0735,ANM-89964-735,ferret,Mixed,HDL,21.4,mg/dL,2025-10-14,Riverside Veterinary Center
+SMP-262316-0167,ANM-34890-167,cat,Maine Coon,TSH,1.2,mIU/L,2025-03-28,Lakeside Pet Hospital
+SMP-575755-0815,ANM-76263-815,rabbit,Netherland Dwarf,RBC,4.2,million/µL,2025-01-16,Eastside Veterinary Group
+SMP-805511-0728,ANM-98125-728,hamster,Syrian,LDL,103.6,mg/dL,2026-03-22,Hilltop Animal Clinic
+SMP-180089-0928,ANM-76910-928,rabbit,Holland Lop,UNKNOWN_TEST_XYZ,36.2,units,2025-07-08,Northside Animal Hospital
+SMP-693418-0664,ANM-99364-664,ferret,Standard,ALP,62.9,U/L,2025-08-13,Lakeside Pet Hospital
+SMP-194511-0708,ANM-48680-708,ferret,Standard,VITD,36.4,ng/mL,2026-08-16,Lakeside Pet Hospital
+SMP-571579-0965,ANM-84928-965,guinea_pig,Abyssinian,HCT,-999.0,%,2025-02-02,Downtown Vet Clinic
+SMP-960394-0256,ANM-39831-256,cat,Persian,LDL,89.7,mg/dL,2025-02-09,West Valley Pet Care
+,ANM-47079-979,hamster,Roborovski,CREA,1.0,mg/dL,2025-10-25,West Valley Pet Care
+SMP-421080-0465,ANM-97026-465,guinea_pig,Abyssinian,HCT,48.5,%,2026-01-11,Metro Pet Hospital
+SMP-837852-0903,ANM-40161-903,rabbit,Mini Rex,TBIL,0.4,invalid_unit_xyz,2026-02-14,Hilltop Animal Clinic
+SMP-741390-0206,ANM-95717-206,hamster,Dwarf,CREA,1.1,mg/dL,2025-11-17,Lakeside Pet Hospital
+SMP-280222-0917,ANM-91018-917,cat,Domestic Shorthair,UNKNOWN_TEST_XYZ,7795.95,units,2026-07-26,Hilltop Animal Clinic
+SMP-374896-0729,ANM-86619-729,ferret,Mixed,ALP,107.0,U/L,2026-07-02,Lakeside Pet Hospital
+SMP-582446-0918,ANM-57428-918,cat,Domestic Shorthair,CBC,5561.62,invalid_unit_xyz,2025-07-14,Eastside Veterinary Group
+SMP-251668-0604,ANM-60277-604,hamster,Mixed,HDL,47.5,mg/dL,2025-05-01,Lakeside Pet Hospital
+SMP-825391-0464,ANM-41890-464,rabbit,Mini Rex,VITD,58.5,ng/mL,2026-09-08,South County Animal Clinic
+SMP-723398-0183,ANM-15209-183,hamster,Mixed,CREA,1.3,mg/dL,2026-05-31,West Valley Pet Care
+SMP-946335-0025,ANM-15695-025,hamster,Syrian,PLT,404681.5,cells/µL,2026-01-30,Lakeside Pet Hospital
+SMP-569945-0461,ANM-12260-461,rabbit,Mixed,RBC,6.41,million/µL,2026-01-01,Central Veterinary Clinic
+SMP-940346-0331,ANM-70901-331,cat,Persian,RBC,5.43,million/µL,2025-08-28,Hilltop Animal Clinic
+SMP-488571-0423,ANM-19038-423,ferret,Mixed,ALP,75.7,U/L,2025-06-12,Metro Pet Hospital
+SMP-328552-0402,ANM-70952-402,hamster,Dwarf,WBC,9872.42,cells/µL,2026-07-01,West Valley Pet Care
+SMP-551989-0138,ANM-56438-138,dog,Mixed,HDL,25.2,mg/dL,2025-07-16,Northside Animal Hospital
+SMP-593355-0559,ANM-78021-559,cat,Ragdoll,GLU,131.7,mg/dL,2025-04-10,Northside Animal Hospital
+SMP-483629-0712,ANM-79579-712,cat,Mixed,HDL,94.6,mg/dL,2025-12-28,Eastside Veterinary Group
+SMP-DUPLICATE-0001,ANM-63088-915,dog,Poodle,ALT,41.9,U/L,2025-08-25,South County Animal Clinic
+SMP-996840-0960,ANM-21835-960,dog,Golden Retriever,TBIL,0.8,invalid_unit_xyz,2026-01-09,Lakeside Pet Hospital
+SMP-622584-0599,ANM-48254-599,rabbit,Mini Rex,PLT,417906.48,cells/µL,2026-02-23,South County Animal Clinic
+SMP-744986-0797,ANM-15683-797,rabbit,Holland Lop,RBC,4.09,million/µL,2025-04-16,Hilltop Animal Clinic
+SMP-749468-0184,ANM-20745-184,dog,Beagle,PLT,404793.86,cells/µL,2025-03-07,Eastside Veterinary Group
+SMP-781446-0115,ANM-58944-115,ferret,Standard,TBIL,0.2,mg/dL,2024-12-24,Eastside Veterinary Group
+SMP-564226-0512,ANM-48974-512,cat,Maine Coon,HCT,54.1,%,2025-07-02,Hilltop Animal Clinic
+SMP-835132-0739,ANM-49608-739,hamster,Mixed,TSH,3.7,mIU/L,2025-11-24,Hilltop Animal Clinic
+SMP-632323-0092,ANM-89818-092,dog,Bulldog,CREA,0.7,mg/dL,2025-08-13,Lakeside Pet Hospital
+SMP-197573-0462,ANM-48566-462,guinea_pig,Mixed,BUN,15.3,mg/dL,2025-05-14,Riverside Veterinary Center
+SMP-493049-0661,ANM-66450-661,hamster,Dwarf,WBC,3787.4,cells/µL,2024-12-05,Lakeside Pet Hospital
+SMP-467121-0849,ANM-82910-849,hamster,Syrian,AST,18.0,U/L,2025-02-18,Central Veterinary Clinic
+SMP-226516-0474,ANM-35242-474,cat,Mixed,BUN,33.1,mg/dL,2025-04-02,Downtown Vet Clinic
+SMP-939482-0145,ANM-24322-145,cat,Domestic Shorthair,RBC,4.73,million/µL,2024-12-26,Downtown Vet Clinic
+SMP-882033-0925,ANM-54500-925,cat,Persian,ALT,72.1,invalid_unit_xyz,2025-01-18,Eastside Veterinary Group
+SMP-837135-0529,ANM-69510-529,ferret,Angora,LDL,148.1,mg/dL,2025-11-19,Hilltop Animal Clinic
+SMP-134985-0706,ANM-85965-706,ferret,Standard,HDL,36.4,mg/dL,2024-12-29,Central Veterinary Clinic
+SMP-520651-0055,ANM-45093-055,dog,Beagle,HGB,11.7,g/dL,2026-03-05,West Valley Pet Care
+SMP-618119-0941,ANM-70811-941,dog,Golden Retriever,UNKNOWN_TEST_XYZ,14.9,units,2026-09-20,Central Veterinary Clinic
+SMP-504832-0627,ANM-96991-627,cat,Maine Coon,CHOL,198.6,mg/dL,2025-11-09,Metro Pet Hospital
+SMP-437902-0301,ANM-70946-301,rabbit,Netherland Dwarf,TBIL,1.1,mg/dL,2025-12-01,Northside Animal Hospital
+SMP-556641-0432,ANM-33086-432,ferret,Mixed,CREA,1.6,mg/dL,2025-10-21,Eastside Veterinary Group
+SMP-871476-0170,ANM-81066-170,ferret,Angora,FT4,1.8,ng/dL,2025-08-31,Lakeside Pet Hospital
+SMP-384076-0472,ANM-50189-472,rabbit,Netherland Dwarf,BUN,27.2,mg/dL,2026-09-28,West Valley Pet Care
+SMP-797229-0292,ANM-59695-292,guinea_pig,American,HDL,92.5,mg/dL,2026-11-12,South County Animal Clinic
+SMP-605612-0847,ANM-39392-847,ferret,Angora,ALP,118.3,U/L,2025-01-25,Northside Animal Hospital
+SMP-599380-0792,ANM-68756-792,cat,Domestic Shorthair,TSH,0.5,mIU/L,2025-04-24,Downtown Vet Clinic
+SMP-805477-0311,ANM-50687-311,ferret,Angora,RBC,3.74,million/µL,2025-03-25,West Valley Pet Care
+SMP-973835-0905,ANM-97562-905,rabbit,Mixed,ALP,86.1,invalid_unit_xyz,2025-05-27,South County Animal Clinic
